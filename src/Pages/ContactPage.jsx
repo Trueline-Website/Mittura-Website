@@ -53,19 +53,79 @@ export default function ContactPage() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[2px] bg-[#C43030]" />
-            <span className="text-[11px] font-bold tracking-[0.3em] uppercase text-[#D4AF37] font-sans">
-              DIRECT INQUIRIES &bull; RFP SUBMISSION
+            <span className="w-8 h-[2px] bg-[#7A1C2A]" />
+            <span className="text-[11px] font-bold tracking-[0.3em] uppercase text-[#EAE0D0] font-sans">
+              LET US COLLABORATE
             </span>
           </div>
 
           <h1 className="font-heading text-5xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight text-white mb-6">
-            CONTACT <span className="text-[#C43030]">US</span>
+            Tell us what <span className="text-[#B69973]">you envision.</span>
           </h1>
 
-          <p className="font-subheading text-lg sm:text-xl text-slate-200 font-normal max-w-2xl leading-relaxed">
-            Connect directly with our engineering and estimating departments for project inquiries, technical tenders, and turnkey feasibility studies across the UAE.
+          <p className="font-subheading text-lg sm:text-xl text-slate-200 font-normal max-w-2xl leading-relaxed mb-10">
+            A dedicated enquiry journey directs each opportunity to the relevant Mittura division.
           </p>
+
+          {/* Two Division Enquiry Cards (PDF Page 8) */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <button
+              type="button"
+              onClick={() =>
+                setFormData((prev) => ({
+                  ...prev,
+                  discipline: "01 | Turnkey Construction & Civil Works",
+                }))
+              }
+              className="text-left p-6 sm:p-8 bg-[#1A1918]/85 border border-white/15 hover:border-[#7A1C2A] transition-all rounded-[4px] group"
+            >
+              <span className="block text-[10px] font-bold tracking-[0.25em] text-[#9A9A9A] uppercase mb-2">
+                CONSTRUCTION &amp; CONTRACTING
+              </span>
+              <span className="font-heading text-xl sm:text-2xl font-bold text-[#F5F4F2] group-hover:text-[#7A1C2A] transition-colors">
+                Discuss a Building Project &rarr;
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() =>
+                setFormData((prev) => ({
+                  ...prev,
+                  discipline: "02 | Luxury Interior Fit-Out",
+                }))
+              }
+              className="text-left p-6 sm:p-8 bg-[#4A372D]/85 border border-white/15 hover:border-[#B69973] transition-all rounded-[4px] group"
+            >
+              <span className="block text-[10px] font-bold tracking-[0.25em] text-[#EAE0D0] uppercase mb-2">
+                HOSPITALITY &amp; FF&amp;E
+              </span>
+              <span className="font-heading text-xl sm:text-2xl font-bold text-[#F8F5EE] group-hover:text-[#B69973] transition-colors">
+                Explore Hospitality Solutions &rarr;
+              </span>
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-white/10 backdrop-blur-sm p-5 rounded-[4px] border border-white/15 text-xs">
+            <div>
+              <span className="block font-bold tracking-[0.2em] text-[#EAE0D0] uppercase mb-1">
+                PROJECT TYPE
+              </span>
+              <span className="text-white/85">Select a division</span>
+            </div>
+            <div>
+              <span className="block font-bold tracking-[0.2em] text-[#EAE0D0] uppercase mb-1">
+                PROJECT DETAILS
+              </span>
+              <span className="text-white/85">Scope / Location / Timeline</span>
+            </div>
+            <div>
+              <span className="block font-bold tracking-[0.2em] text-[#EAE0D0] uppercase mb-1">
+                GET IN TOUCH
+              </span>
+              <span className="text-white/85">Request a consultation</span>
+            </div>
+          </div>
         </div>
       </section>
 

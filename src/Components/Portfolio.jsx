@@ -7,14 +7,20 @@ import logoWhite from "../assets/mitturafooter.png";
 import ProjectCardImage from "./ProjectCardImage";
 
 export default function Portfolio() {
-  const [activeFilter, setActiveFilter] = useState("All");
+  const [activeFilter, setActiveFilter] = useState("ALL PROJECTS");
 
-  const categories = ["All", "Commercial", "Residential", "Healthcare", "Retail"];
+  const categories = ["ALL PROJECTS", "CONSTRUCTION", "HOSPITALITY & FF&E"];
 
   const filteredProjects =
-    activeFilter === "All"
+    activeFilter === "ALL PROJECTS"
       ? projectsData
-      : projectsData.filter((p) => p.category === activeFilter);
+      : activeFilter === "HOSPITALITY & FF&E"
+      ? projectsData.filter((p) =>
+          ["Residential", "Retail", "Hospitality"].includes(p.category)
+        )
+      : projectsData.filter((p) =>
+          ["Commercial", "Healthcare", "Construction"].includes(p.category)
+        );
 
   const metrics = [
     {

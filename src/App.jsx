@@ -7,6 +7,8 @@ import AboutPage from "./Pages/AboutPage.jsx";
 import ProjectDetail from "./Pages/ProjectDetail.jsx";
 import PortfolioPage from "./Pages/PortfolioPage.jsx";
 import ContactPage from "./Pages/ContactPage.jsx";
+import ConstructionPage from "./Pages/ConstructionPage.jsx";
+import HospitalityPage from "./Pages/HospitalityPage.jsx";
 import NotFound from "./Pages/NotFound.jsx";
 import Footer from "./Components/Footer.jsx";
 import ConstructionLoader from "./Components/ConstructionLoader.jsx";
@@ -58,6 +60,8 @@ function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/portfolio" element={<PortfolioPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/construction" element={<ConstructionPage />} />
+            <Route path="/hospitality" element={<HospitalityPage />} />
             <Route path="/projects/:id" element={<ProjectDetail />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

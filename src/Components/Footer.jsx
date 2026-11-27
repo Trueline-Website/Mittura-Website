@@ -1,14 +1,36 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Phone, Mail, MapPin, Globe, ArrowRight, ShieldCheck } from "lucide-react";
 import logoWhite from "../assets/mitturafooter.png";
 
 export default function Footer() {
+  const { pathname } = useLocation();
+  const isHospitality = pathname === "/hospitality";
+  const isConstruction = pathname === "/construction";
+
+  const footerClass = isHospitality
+    ? "bg-[#4A372D] border-t-2 border-[#B69973]"
+    : isConstruction
+    ? "bg-[#1A1918] border-t-2 border-[#7A1C2A]"
+    : "bg-[#3D181A] border-t-2 border-[#C43030]";
+
+  const bannerClass = isHospitality
+    ? "bg-gradient-to-r from-[#4A372D] via-[#5C4438] to-[#4A372D]"
+    : isConstruction
+    ? "bg-gradient-to-r from-[#1A1918] via-[#2A2827] to-[#1A1918]"
+    : "bg-gradient-to-r from-[#3D181A] via-[#812425] to-[#3D181A]";
+
+  const ctaBtnClass = isHospitality
+    ? "bg-[#B69973] hover:bg-[#9B7F5C] text-[#1E1410]"
+    : isConstruction
+    ? "bg-[#7A1C2A] hover:bg-[#5E1520] text-[#F5F4F2]"
+    : "bg-[#C43030] hover:bg-[#812425] text-white";
+
   return (
-    <footer className="relative w-full bg-[#3D181A] text-white overflow-hidden border-t-2 border-[#C43030] select-none">
+    <footer className={`relative w-full text-white overflow-hidden select-none ${footerClass}`}>
       
       {/* SECTION 04: TOP HIGH-IMPACT CONTACT BANNER */}
-      <div className="relative border-b border-white/10 bg-gradient-to-r from-[#3D181A] via-[#812425] to-[#3D181A] py-20 lg:py-24">
+      <div className={`relative border-b border-white/10 ${bannerClass} py-20 lg:py-24`}>
         {/* Subtle architectural lighting accents */}
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#C43030]/20 rounded-full blur-[140px] pointer-events-none" />
         <div className="absolute bottom-0 left-1/4 w-80 h-80 bg-[#D4AF37]/10 rounded-full blur-[120px] pointer-events-none" />
@@ -44,7 +66,7 @@ export default function Footer() {
 
             <Link
               to="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3.5 sm:py-4 bg-[#C43030] hover:bg-[#812425] text-white font-heading text-xs sm:text-sm font-bold tracking-[0.1em] sm:tracking-[0.15em] uppercase transition-all duration-300 shadow-xl active:scale-95 rounded-[4px] whitespace-nowrap shrink-0"
+              className={`w-full sm:w-auto inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-3.5 sm:py-4 ${ctaBtnClass} font-heading text-xs sm:text-sm font-bold tracking-[0.1em] sm:tracking-[0.15em] uppercase transition-all duration-300 shadow-xl active:scale-95 rounded-[4px] whitespace-nowrap shrink-0`}
             >
               <span className="whitespace-nowrap">SUBMIT RFP / GET IN TOUCH</span>
               <ArrowRight className="w-4 h-4 shrink-0" />

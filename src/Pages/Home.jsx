@@ -1,5 +1,6 @@
 import React from "react";
 import Hero from "../Components/Hero";
+import DivisionsSection from "../Components/DivisionsSection";
 import Services from "../Components/Services";
 import About from "../Components/About";
 import Portfolio from "../Components/Portfolio";
@@ -8,8 +9,11 @@ import Clients from "../Components/Clients";
 export default function Home({ isLoaded = true }) {
   return (
     <div className="w-full bg-white font-sans antialiased">
-      {/* HERO HEADER (FULL SCREEN ARCHITECTURAL) */}
+      {/* SPLIT HERO HEADER */}
       <Hero isLoaded={isLoaded} />
+
+      {/* OUR DIVISIONS & CAPABILITIES (PDF PAGES 3-5) */}
+      <DivisionsSection />
 
       {/* SECTION 01: 'OUR SERVICES' (STAGGERED EDITORIAL GRID) */}
       <Services />

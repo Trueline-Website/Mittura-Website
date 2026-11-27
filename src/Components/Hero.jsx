@@ -1,187 +1,123 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
+const divisions = [
+  {
+    id: "construction",
+    badge: "DIVISION 01",
+    title: "CONSTRUCTION & CONTRACTING",
+    subtitle:
+      "Civil engineering, structural works, turnkey fit-out, and integrated MEP across landmark developments.",
+    image: "/hero-highrise.png",
+    imageClass: "grayscale contrast-125",
+    overlayClass:
+      "bg-gradient-to-t from-[#1A1918] via-[#1A1918]/50 to-[#1A1918]/20",
+    accentBorder: "border-[#7A1C2A]",
+    badgeText: "text-[#9A9A9A]",
+    titleText: "text-[#F5F4F2]",
+    subtitleText: "text-[#F5F4F2]/80",
+    primaryBtnClass: "bg-[#7A1C2A] hover:bg-[#5E1520] text-[#F5F4F2]",
+    secondaryBtnClass:
+      "border border-white/30 hover:border-white bg-black/30 hover:bg-black/60 text-[#F5F4F2]",
+    primaryCta: { label: "EXPLORE CONSTRUCTION", to: "/construction" },
+    secondaryCta: { label: "INQUIRE NOW", to: "/contact" },
+    delay: 0.15,
+  },
+  {
+    id: "hospitality",
+    badge: "DIVISION 02",
+    title: "HOSPITALITY & FF&E",
+    subtitle:
+      "Bespoke furniture, fixtures, equipment, and curated interior experiences for luxury hospitality spaces.",
+    image: "/hero-fitout.png",
+    imageClass: "",
+    overlayClass:
+      "bg-gradient-to-t from-[#4A372D] via-[#4A372D]/45 to-[#4A372D]/15",
+    accentBorder: "border-[#B69973]",
+    badgeText: "text-[#EAE0D0]",
+    titleText: "text-[#F8F5EE]",
+    subtitleText: "text-[#EAE0D0]/90",
+    primaryBtnClass: "bg-[#B69973] hover:bg-[#9B7F5C] text-[#1E1410]",
+    secondaryBtnClass:
+      "border border-[#EAE0D0]/35 hover:border-[#F8F5EE] bg-[#4A372D]/40 hover:bg-[#4A372D]/75 text-[#F8F5EE]",
+    primaryCta: { label: "EXPLORE HOSPITALITY", to: "/hospitality" },
+    secondaryCta: { label: "INQUIRE NOW", to: "/contact" },
+    delay: 0.25,
+  },
+];
+
 export default function Hero({ isLoaded = true }) {
-  const [activeSlide, setActiveSlide] = useState(0);
-
-  const architecturalSlides = [
-    {
-      title: "LUXURY HIGH-RISE & CIVIL",
-      location: "Dubai Marina / Downtown",
-      tag: "CIVIL ARCHITECTURE",
-      image: "/hero-highrise.png",
-      sector: "Commercial & Residential"
-    },
-    {
-      title: "PREMIER INFRASTRUCTURE",
-      location: "Sheikh Zayed Corridor",
-      tag: "TURNKEY WORKS",
-      image: "/hero-bridge.png",
-      sector: "Urban Infrastructure"
-    },
-    {
-      title: "COMMERCIAL AIRPORT & TERMINALS",
-      location: "Dubai Aviation Hub",
-      tag: "COMPLEX MEP & CIVIL",
-      image: "/hero-terminal.png",
-      sector: "Industrial & Transport"
-    },
-    {
-      title: "PRIVATE LUXURY ESTATES",
-      location: "Emirates Hills / Palm Jumeirah",
-      tag: "SUPER-PRIME FIT-OUT",
-      image: "/hero-villa.png",
-      sector: "Bespoke Residences"
-    }
-  ];
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % architecturalSlides.length);
-    }, 6000);
-    return () => clearInterval(timer);
-  }, [architecturalSlides.length]);
-
   return (
-    <section className="relative w-full min-h-screen bg-[#3D181A] text-white flex flex-col justify-between pt-28 pb-12 overflow-hidden select-none">
-      
-      {/* 60% VISUAL FOCAL POINT: HIGH-CONTRAST ARCHITECTURAL PHOTOGRAPHY BACKDROP */}
-      <div className="absolute inset-0 z-0">
-        {architecturalSlides.map((slide, idx) => (
-          <div
-            key={idx}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              activeSlide === idx ? "opacity-100" : "opacity-0"
-            }`}
-          >
-            <img
-              src={slide.image}
-              alt={slide.title}
-              className="w-full h-full object-cover object-center scale-105 transition-transform duration-[8000ms] ease-out"
-              style={{
-                transform: activeSlide === idx ? "scale(1.0)" : "scale(1.08)"
-              }}
-            />
-            {/* Deep Ebony (#3D181A) & dark architectural gradient overlays with high contrast */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#3D181A] via-[#3D181A]/80 to-transparent w-full lg:w-3/4" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#3D181A] via-transparent to-[#3D181A]/70" />
-            <div className="absolute inset-0 bg-[#000000]/30" />
-          </div>
-        ))}
-      </div>
-
-      {/* RIGHT EDGE VERTICAL SIDEBAR MARKER (SMALL-CAPS INTER) */}
-      <motion.aside
-        initial={{ opacity: 0, x: 20 }}
-        animate={isLoaded ? { opacity: 1, x: 0 } : { opacity: 0, x: 20 }}
-        transition={{ duration: 0.8, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
-        className="hidden xl:flex fixed right-8 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-6 pointer-events-none"
-      >
-        <div className="w-[1px] h-16 bg-white/20" />
-        <span
-          className="text-[11px] font-semibold tracking-[0.35em] text-white/70 uppercase writing-mode-vertical"
-          style={{ writingMode: "vertical-rl" }}
+    <section className="relative w-full min-h-screen bg-[#1A1918] text-white flex flex-col lg:flex-row pt-20 lg:pt-0 overflow-hidden select-none">
+      {divisions.map((division, idx) => (
+        <div
+          key={division.id}
+          className={`relative flex-1 lg:hover:flex-[1.12] min-h-[75vh] lg:min-h-screen flex flex-col justify-end p-8 sm:p-12 lg:p-16 transition-all duration-700 ease-out overflow-hidden group ${
+            idx === 0 ? "border-b lg:border-b-0 lg:border-r border-white/15" : ""
+          }`}
         >
-          CONSTRUCTION | FIT-OUT | MEP | INFRASTRUCTURE
-        </span>
-        <div className="w-[1px] h-16 bg-white/20" />
-      </motion.aside>
+          {/* Background Image */}
+          <img
+            src={division.image}
+            alt={division.title}
+            className={`absolute inset-0 w-full h-full object-cover object-center transition-transform duration-1000 ease-out group-hover:scale-105 ${division.imageClass}`}
+          />
 
-      {/* MAIN EDITORIAL HERO CONTAINER */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-auto py-10">
-        <div className="max-w-3xl flex flex-col items-start">
-          
-          {/* BRAND ACCENT / 10% CLEARSPACE BADGE */}
+          {/* Clean Bottom-Up Gradient Overlay */}
+          <div className={`absolute inset-0 ${division.overlayClass}`} />
+
+          {/* Content */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={isLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-            transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="inline-flex items-center gap-3 px-3.5 py-1.5 bg-[#000000]/60 backdrop-blur-md border-l-2 border-[#C43030] mb-8"
+            initial={{ opacity: 0, y: 24 }}
+            animate={isLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+            transition={{
+              duration: 0.75,
+              delay: division.delay,
+              ease: [0.16, 1, 0.3, 1],
+            }}
+            className="relative z-10 max-w-xl"
           >
-            <span className="w-2 h-2 rounded-full bg-[#C43030] animate-pulse" />
-            <span className="text-[11px] font-bold tracking-[0.25em] text-white uppercase font-sans">
-              DUBAI, UAE &bull; ESTABLISHED 2018
-            </span>
-          </motion.div>
+            <div className={`border-l-[3px] ${division.accentBorder} pl-5 mb-5`}>
+              <span
+                className={`block text-[11px] font-bold tracking-[0.28em] ${division.badgeText} uppercase mb-2.5`}
+              >
+                {division.badge}
+              </span>
+              <h1
+                className={`font-heading text-3xl sm:text-4xl xl:text-[42px] font-black tracking-[-0.02em] leading-[1.1] ${division.titleText} uppercase lg:min-h-[92px] flex items-end`}
+              >
+                {division.title}
+              </h1>
+            </div>
 
-          {/* MAIN DISPLAY: BRAND MESSAGE IN INTER BOLD (WHITE) */}
-          <motion.h1
-            initial={{ opacity: 0, y: 35 }}
-            animate={isLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 35 }}
-            transition={{ duration: 0.85, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-[84px] font-black tracking-[-0.04em] leading-[1.05] text-white uppercase mb-6 select-none drop-shadow-sm max-w-4xl"
-          >
-            BUILDING EXCELLENCE. <br className="hidden sm:inline" />
-            <span className="text-white/80">DELIVERING TRUST.</span>
-          </motion.h1>
-
-          {/* SUB-HEADER IN ROBOTO SLAB */}
-          <motion.h2
-            initial={{ opacity: 0, x: -25 }}
-            animate={isLoaded ? { opacity: 1, x: 0 } : { opacity: 0, x: -25 }}
-            transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="font-subheading text-lg sm:text-xl md:text-2xl text-slate-100 font-normal tracking-wide mb-8 max-w-2xl border-l-2 border-[#D4AF37] pl-4 leading-relaxed"
-          >
-            Delivering end-to-end infrastructure solutions with precision and reliability.
-          </motion.h2>
-
-          {/* BODY TEXT IN INTER REGULAR */}
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={isLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-            transition={{ duration: 0.75, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="font-body text-slate-300 text-sm sm:text-base max-w-xl leading-[1.65] mb-10"
-          >
-            Mittura Building Contracting L.L.C. takes direct control of the construction lifecycle across civil engineering, luxury interior fit-out, and MEP solutions across landmark UAE developments with our signature 24-Month Platinum Guarantee.
-          </motion.p>
-
-          {/* PRIMARY ACTION: RECTANGULAR MITTURA RED BUTTON, WHITE TEXT 'INQUIRE NOW' */}
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            animate={isLoaded ? { opacity: 1, y: 0 } : { opacity: 0, y: 25 }}
-            transition={{ duration: 0.75, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto"
-          >
-            <Link
-              to="/contact"
-              className="bg-[#C43030] hover:bg-[#812425] text-white px-8 py-4 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase transition-all duration-300 flex items-center justify-center gap-3 shadow-lg active:scale-95 group rounded-[4px]"
+            <p
+              className={`font-body ${division.subtitleText} text-sm sm:text-[15px] leading-relaxed mb-8 max-w-md lg:min-h-[48px]`}
             >
-              <span>INQUIRE NOW</span>
-            </Link>
+              {division.subtitle}
+            </p>
 
-            <Link
-              to="/portfolio"
-              className="border border-white/30 hover:border-white bg-[#000000]/40 hover:bg-[#000000]/70 text-white px-7 py-4 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm rounded-[4px]"
-            >
-              <span>EXPLORE PORTFOLIO</span>
-              <ChevronRight className="w-4 h-4 text-[#C43030]" />
-            </Link>
+            {/* Two Buttons per Side */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <Link
+                to={division.primaryCta.to}
+                className={`${division.primaryBtnClass} px-7 py-3.5 text-[11px] font-bold tracking-[0.18em] uppercase transition-all duration-300 flex items-center justify-center gap-2.5 shadow-lg active:scale-95 rounded-[2px]`}
+              >
+                <span>{division.primaryCta.label}</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+
+              <Link
+                to={division.secondaryCta.to}
+                className={`${division.secondaryBtnClass} px-6 py-3.5 text-[11px] font-bold tracking-[0.18em] uppercase transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm rounded-[2px]`}
+              >
+                <span>{division.secondaryCta.label}</span>
+              </Link>
+            </div>
           </motion.div>
-
         </div>
-      </div>
-
-      {/* BOTTOM MARQUEE / EDITORIAL RHYTHM STRIP */}
-      <div className="relative z-10 w-full border-t border-white/10 bg-[#000000]/40 backdrop-blur-sm py-3 px-4 sm:px-8">
-        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4 text-[11px] font-medium tracking-[0.15em] text-white/70 uppercase">
-          <div className="flex items-center gap-6">
-            <span className="text-[#C43030] font-bold">01 //</span>
-            <span>CIVIL CONTRACTING</span>
-            <span className="text-[#C43030] font-bold">02 //</span>
-            <span>LUXURY FIT-OUT</span>
-            <span className="text-[#C43030] font-bold">03 //</span>
-            <span>INTEGRATED MEP</span>
-            <span className="text-[#C43030] font-bold">04 //</span>
-            <span>FAÇADES & GLASS</span>
-          </div>
-          <div className="hidden md:flex items-center gap-3 text-white/50">
-            <span>DUBAI MUNICIPALITY &bull; DEWA &bull; DCD APPROVED</span>
-          </div>
-        </div>
-      </div>
-
+      ))}
     </section>
   );
 }
