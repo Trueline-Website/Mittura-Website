@@ -94,8 +94,8 @@ export default function ConstructionPage() {
 
   return (
     <div className="w-full bg-[#F5F4F2] text-[#1A1918] font-sans antialiased select-none">
-      {/* 1. ASYMMETRIC SPLIT ARCHITECTURAL HERO */}
-      <section className="w-full bg-[#1A1918] text-[#F5F4F2] pt-24 lg:pt-28">
+      {/* 1. ASYMMETRIC SPLIT ARCHITECTURAL HERO (OVERVIEW) */}
+      <section id="overview" className="w-full bg-[#1A1918] text-[#F5F4F2] pt-24 lg:pt-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-[78vh]">
           {/* Left Editorial Column */}
           <div className="lg:col-span-6 px-6 sm:px-10 lg:px-12 py-14 lg:py-20 flex flex-col justify-between">
@@ -165,8 +165,28 @@ export default function ConstructionPage() {
         </div>
       </section>
 
-      {/* 2. EDITORIAL CAPABILITIES LIST */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-28">
+      {/* ARCHITECTURE SECTION NAV */}
+      <nav className="w-full bg-white border-b border-[#1A1918]/10 sticky top-[68px] z-30">
+        <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 grid grid-cols-2 md:grid-cols-4 divide-x divide-[#1A1918]/10">
+          {[
+            { label: "Overview", href: "#overview" },
+            { label: "Services & Capabilities", href: "#services-capabilities" },
+            { label: "Construction Projects", href: "#construction-projects" },
+            { label: "Quality & Safety", href: "#quality-safety" },
+          ].map((nav) => (
+            <a
+              key={nav.href}
+              href={nav.href}
+              className="py-3.5 px-4 text-center text-xs font-bold tracking-[0.12em] uppercase text-[#1A1918]/75 hover:text-[#7A1C2A] hover:bg-[#F5F4F2]/60 transition-colors"
+            >
+              {nav.label}
+            </a>
+          ))}
+        </div>
+      </nav>
+
+      {/* 2. EDITORIAL CAPABILITIES LIST (SERVICES & CAPABILITIES) */}
+      <section id="services-capabilities" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-28">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-14">
           <div className="lg:col-span-5">
             <span className="block text-[11px] font-bold tracking-[0.25em] text-[#7A1C2A] uppercase mb-3">
@@ -249,6 +269,7 @@ export default function ConstructionPage() {
             <img
               src={activeService.images[0]}
               alt={activeService.title}
+              className="w-full h-full object-cover grayscale contrast-125 transition-all duration-700"
               className="w-full h-full object-cover transition-all duration-700"
             />
             <div className="absolute bottom-4 left-4 bg-[#1A1918]/90 text-[#F5F4F2] px-3 py-1.5 text-[10px] font-bold tracking-[0.22em] uppercase">
@@ -292,8 +313,8 @@ export default function ConstructionPage() {
         </div>
       </section>
 
-      {/* 3. EXECUTION METHODOLOGY (SPLIT IMAGE + TIMELINE) */}
-      <section className="w-full bg-[#1A1918] text-[#F5F4F2]">
+      {/* 3. EXECUTION METHODOLOGY (QUALITY & SAFETY) */}
+      <section id="quality-safety" className="w-full bg-[#1A1918] text-[#F5F4F2]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-5 relative min-h-[320px] lg:min-h-full overflow-hidden">
             <img
@@ -329,8 +350,8 @@ export default function ConstructionPage() {
         </div>
       </section>
 
-      {/* 4. SELECTED WORKS */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-28">
+      {/* 4. SELECTED WORKS (CONSTRUCTION PROJECTS) */}
+      <section id="construction-projects" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-28">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
           <div>
             <span className="block text-[11px] font-bold tracking-[0.25em] text-[#7A1C2A] uppercase mb-2">

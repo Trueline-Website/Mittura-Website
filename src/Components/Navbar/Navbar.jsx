@@ -75,17 +75,6 @@ export default function Navbar() {
           {/* DESKTOP NAVIGATION (INTER REGULAR) */}
           <nav className="hidden lg:flex items-center gap-8 xl:gap-10">
             <Link
-              to="/"
-              className={`text-[14px] font-medium tracking-wide uppercase transition-colors duration-200 ${
-                isActive("/")
-                  ? "text-[#C43030] font-bold"
-                  : "text-slate-800 hover:text-[#C43030]"
-              }`}
-            >
-              Home
-            </Link>
-
-            <Link
               to="/about"
               className={`text-[14px] font-medium tracking-wide uppercase transition-colors duration-200 ${
                 isActive("/about")
@@ -96,21 +85,21 @@ export default function Navbar() {
               About
             </Link>
 
-            {/* SERVICES DROPDOWN */}
+            {/* DIVISIONS DROPDOWN */}
             <div
               className="relative"
               onMouseEnter={openServices}
               onMouseLeave={closeServices}
             >
               <Link
-                to="/#services"
+                to="/#divisions"
                 className={`inline-flex items-center gap-1.5 text-[14px] font-medium tracking-wide uppercase transition-colors duration-200 ${
-                  servicesOpen
+                  servicesOpen || isActive("/construction") || isActive("/hospitality")
                     ? "text-[#C43030]"
                     : "text-slate-800 hover:text-[#C43030]"
                 }`}
               >
-                Services
+                Divisions
                 <ChevronDown
                   className={`w-3.5 h-3.5 transition-transform duration-200 ${
                     servicesOpen ? "rotate-180 text-[#C43030]" : "text-slate-500"
@@ -118,7 +107,7 @@ export default function Navbar() {
                 />
               </Link>
 
-              {/* SERVICES FLYOUT */}
+              {/* DIVISIONS FLYOUT */}
               <div
                 className={`absolute left-0 top-full mt-3 w-80 rounded-xl bg-white border border-slate-200 shadow-xl transition-all duration-200 p-3 z-50 ${
                   servicesOpen
@@ -128,30 +117,44 @@ export default function Navbar() {
               >
                 <div className="px-3 py-2 border-b border-slate-100 mb-1">
                   <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-400">
-                    Official Disciplines
+                    Our Divisions
                   </span>
                 </div>
                 <div className="flex flex-col">
-                  {services.map((service) => (
-                    <Link
-                      key={service.id}
-                      to={`/#service-${service.id}`}
-                      onClick={() => setServicesOpen(false)}
-                      className="group flex items-start gap-3 p-2.5 rounded-lg hover:bg-[#F5F5F5] transition-colors"
-                    >
-                      <span className="text-xs font-mono font-bold text-[#C43030] mt-0.5">
-                        {service.number || service.id}
-                      </span>
-                      <div>
-                        <p className="text-xs font-bold text-slate-900 group-hover:text-[#C43030] transition-colors uppercase tracking-tight">
-                          {service.title}
-                        </p>
-                        <p className="text-[11px] text-slate-500 line-clamp-1 font-normal">
-                          {service.lead}
-                        </p>
-                      </div>
-                    </Link>
-                  ))}
+                  <Link
+                    to="/construction"
+                    onClick={() => setServicesOpen(false)}
+                    className="group flex items-start gap-3 p-2.5 rounded-lg hover:bg-[#F5F5F5] transition-colors"
+                  >
+                    <span className="text-xs font-mono font-bold text-[#7A1C2A] mt-0.5">
+                      01
+                    </span>
+                    <div>
+                      <p className="text-xs font-bold text-slate-900 group-hover:text-[#7A1C2A] transition-colors uppercase tracking-tight">
+                        Construction &amp; Contracting
+                      </p>
+                      <p className="text-[11px] text-slate-500 line-clamp-1 font-normal">
+                        Civil, Fit-out, MEP &amp; Infrastructure
+                      </p>
+                    </div>
+                  </Link>
+                  <Link
+                    to="/hospitality"
+                    onClick={() => setServicesOpen(false)}
+                    className="group flex items-start gap-3 p-2.5 rounded-lg hover:bg-[#F5F5F5] transition-colors"
+                  >
+                    <span className="text-xs font-mono font-bold text-[#B69973] mt-0.5">
+                      02
+                    </span>
+                    <div>
+                      <p className="text-xs font-bold text-slate-900 group-hover:text-[#4A372D] transition-colors uppercase tracking-tight">
+                        Hospitality &amp; FF&amp;E
+                      </p>
+                      <p className="text-[11px] text-slate-500 line-clamp-1 font-normal">
+                        Bespoke Interiors, Joinery &amp; FF&amp;E
+                      </p>
+                    </div>
+                  </Link>
                 </div>
               </div>
             </div>

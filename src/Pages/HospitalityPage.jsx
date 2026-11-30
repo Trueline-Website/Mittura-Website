@@ -123,14 +123,50 @@ const processSteps = [
   },
 ];
 
+const materials = [
+  {
+    title: "Natural Stone & Marble",
+    desc: "Book-matched slabs, travertine, and custom terrazzo for lobbies, vanities, and dining counters.",
+  },
+  {
+    title: "Architectural Timber & Veneers",
+    desc: "Fluted walnut, smoked oak, and acoustic timber paneling finished to hospitality-grade durability.",
+  },
+  {
+    title: "Brushed Brass & Upholstery",
+    desc: "Patinated metal inlays, contract-grade bouclé, and full-grain leather for bespoke seating.",
+  },
+];
+
+const hospitalityWorks = [
+  {
+    title: "Luxury Hotel Lobby & Lounge",
+    sector: "Hospitality Spaces",
+    location: "Downtown Dubai",
+    image: "/hero-fitout.png",
+  },
+  {
+    title: "Signature Fine Dining & Bar",
+    sector: "F&B & Lounges",
+    location: "DIFC",
+    image: "/photo2.jpeg",
+  },
+  {
+    title: "Private Resort Suites & Villas",
+    sector: "Bespoke FF&E",
+    location: "Palm Jumeirah",
+    image: "/hero-villa.png",
+  },
+];
+
 export default function HospitalityPage() {
   const [activeServiceIdx, setActiveServiceIdx] = useState(0);
   const activeService = hospitalityServices[activeServiceIdx];
 
   return (
     <div className="w-full bg-[#F8F5EE] text-[#4A372D] font-sans antialiased select-none">
-      {/* 1. ASYMMETRIC SPLIT EDITORIAL HERO */}
-      <section className="w-full bg-[#4A372D] text-[#F8F5EE] pt-24 lg:pt-28">
+      {/* 1. ASYMMETRIC SPLIT EDITORIAL HERO (OVERVIEW) */}
+      <section id="overview" className="w-full bg-[#4A372D] text-[#F8F5EE] pt-24 lg:pt-28">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-[78vh]">
           <div className="lg:col-span-6 px-6 sm:px-10 lg:px-12 py-14 lg:py-20 flex flex-col justify-between">
             <div>
@@ -197,8 +233,28 @@ export default function HospitalityPage() {
         </div>
       </section>
 
-      {/* 2. EXPLORE THE OFFERING */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-24">
+      {/* ARCHITECTURE SECTION NAV */}
+      <nav className="w-full bg-white border-b border-[#4A372D]/10 sticky top-[68px] z-30">
+        <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 grid grid-cols-2 md:grid-cols-4 divide-x divide-[#4A372D]/10">
+          {[
+            { label: "Overview", href: "#overview" },
+            { label: "Hospitality Solutions", href: "#hospitality-solutions" },
+            { label: "FF&E Categories", href: "#ffe-categories" },
+            { label: "Hospitality Projects", href: "#hospitality-projects" },
+          ].map((nav) => (
+            <a
+              key={nav.href}
+              href={nav.href}
+              className="py-3.5 px-4 text-center text-xs font-bold tracking-[0.12em] uppercase text-[#4A372D]/75 hover:text-[#B69973] hover:bg-[#F8F5EE]/60 transition-colors"
+            >
+              {nav.label}
+            </a>
+          ))}
+        </div>
+      </nav>
+
+      {/* 2. EXPLORE THE OFFERING (HOSPITALITY SOLUTIONS) */}
+      <section id="hospitality-solutions" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-14">
           <div className="lg:col-span-5">
             <span className="block text-[11px] font-bold tracking-[0.25em] text-[#B69973] uppercase mb-3">
@@ -235,8 +291,8 @@ export default function HospitalityPage() {
         </div>
       </section>
 
-      {/* 3. HOSPITALITY & FF&E SERVICES (INTERACTIVE SHOWCASE) */}
-      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pb-20 lg:pb-28">
+      {/* 3. HOSPITALITY & FF&E SERVICES (FF&E CATEGORIES) */}
+      <section id="ffe-categories" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pb-20 lg:pb-28">
         <div className="border-t border-[#4A372D]/15 pt-16 mb-10">
           <span className="block text-[11px] font-bold tracking-[0.25em] text-[#B69973] uppercase mb-2">
             DETAIL-LED EXECUTION
@@ -349,7 +405,77 @@ export default function HospitalityPage() {
         </div>
       </section>
 
-      {/* 5. CTA BAND */}
+      {/* 5. MATERIALITY & CRAFTSMANSHIP */}
+      <section className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 py-20 lg:py-24">
+        <div className="mb-12">
+          <span className="block text-[11px] font-bold tracking-[0.25em] text-[#B69973] uppercase mb-2">
+            MATERIALITY &amp; FINISHES
+          </span>
+          <h2 className="font-heading text-3xl sm:text-4xl font-black text-[#4A372D]">
+            Tactile Details Built to Endure
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {materials.map((mat, i) => (
+            <div key={mat.title} className="border-t border-[#4A372D]/20 pt-6">
+              <span className="block text-xs font-black tracking-[0.2em] text-[#B69973] mb-3">
+                0{i + 1}
+              </span>
+              <h3 className="font-heading text-xl font-bold text-[#4A372D] mb-2">
+                {mat.title}
+              </h3>
+              <p className="text-sm text-[#4A372D]/75 leading-relaxed">
+                {mat.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 6. SELECTED HOSPITALITY WORKS (HOSPITALITY PROJECTS) */}
+      <section id="hospitality-projects" className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pb-20 lg:pb-28">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4 border-t border-[#4A372D]/15 pt-16">
+          <div>
+            <span className="block text-[11px] font-bold tracking-[0.25em] text-[#B69973] uppercase mb-2">
+              SELECTED WORKS
+            </span>
+            <h2 className="font-heading text-3xl sm:text-4xl font-black text-[#4A372D]">
+              Hospitality &amp; FF&amp;E Portfolio
+            </h2>
+          </div>
+          <Link
+            to="/portfolio"
+            className="inline-flex items-center gap-2 text-xs font-bold tracking-[0.18em] uppercase text-[#4A372D] hover:text-[#B69973] transition-colors"
+          >
+            <span>Explore Full Portfolio</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {hospitalityWorks.map((work) => (
+            <div key={work.title} className="group">
+              <div className="h-72 overflow-hidden mb-4 bg-[#4A372D]">
+                <img
+                  src={work.image}
+                  alt={work.title}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
+              <div className="flex items-center justify-between text-[11px] font-bold tracking-[0.18em] uppercase text-[#B69973] mb-1">
+                <span>{work.sector}</span>
+                <span className="text-[#4A372D]/50">{work.location}</span>
+              </div>
+              <h3 className="font-heading text-lg font-bold text-[#4A372D]">
+                {work.title}
+              </h3>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 7. CTA BAND */}
       <section className="w-full bg-[#EAE0D0] text-[#4A372D] py-16">
         <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
