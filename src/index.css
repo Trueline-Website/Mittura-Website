@@ -2,42 +2,46 @@
 
 @theme {
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-serif: 'Roboto Slab', serif;
-  --font-slab: 'Roboto Slab', serif;
+  --font-serif: 'Roboto Slab', Georgia, serif;
+  --font-slab: 'Roboto Slab', Georgia, serif;
 
-  --color-mittura-red: #C43030;
-  --color-heritage-crimson: #812425;
-  --color-deep-ebony: #3D181A;
+  /* Brand Palette: Gradient Red (#AA2B2B -> #40181A), White & Black Text */
+  --color-mittura-red-light: #AA2B2B;
+  --color-mittura-red: #8b2626;
+  --color-mittura-red-deep: #5c1c1c;
+  --color-mittura-red-darkest: #40181A;
   --color-core-black: #000000;
-  --color-muted-gold: #D4AF37;
-  --color-slate-blue: #2F4F6F;
-  --color-neutral-offwhite: #F5F5F5;
+  --color-pure-white: #FFFFFF;
 }
 
 :root {
-  --mittura-red: #C43030;
-  --heritage-crimson: #812425;
-  --deep-ebony: #3D181A;
+  --mittura-red-light: #AA2B2B;
+  --mittura-red: #8b2626;
+  --mittura-red-deep: #5c1c1c;
+  --mittura-red-darkest: #40181A;
   --black: #000000;
-  --muted-gold: #D4AF37;
-  --accent-green: #30C46A;
-  --balance-blue: #2F4F6F;
-  --neutral: #F5F5F5;
-  --brand-gradient: linear-gradient(90deg, #3D181A 0%, #812425 45%, #C43030 100%);
-  --font-head: "Inter", sans-serif;
-  --font-sub: "Roboto Slab", serif;
-  --font-body: "Inter", sans-serif;
+  --white: #FFFFFF;
+  --surface-muted: #F7F7F7;
+  --border-subtle: #E5E5E5;
+}
 
-  /* Backward compatibility aliases */
-  --brand-red: #C43030;
-  --core-black: #000000;
-  --slate-blue: #2F4F6F;
-  --neutral-offwhite: #F5F5F5;
+.bg-mittura-gradient {
+  background: linear-gradient(100deg, #AA2B2B 0%, #8b2626 32%, #5c1c1c 68%, #40181A 100%);
+}
+
+.bg-mittura-overlay {
+  background: linear-gradient(105deg, rgba(34, 10, 11, 0.72) 0%, rgba(64, 24, 26, 0.50) 48%, rgba(92, 28, 28, 0.25) 100%);
+}
+
+.bg-mittura-card-overlay {
+  background: linear-gradient(to top, rgba(30, 8, 9, 0.95) 0%, rgba(64, 24, 26, 0.62) 38%, rgba(64, 24, 26, 0.10) 70%, rgba(30, 8, 9, 0) 100%);
 }
 
 html {
   scroll-behavior: smooth;
   font-family: 'Inter', sans-serif;
+  background-color: #FFFFFF;
+  color: #000000;
 }
 
 body {
@@ -46,14 +50,14 @@ body {
   background-color: #FFFFFF;
 }
 
-/* Typography System */
+/* Brand Fonts Only: Inter & Roboto Slab */
 .font-heading {
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
 }
 
+.font-editorial,
 .font-subheading {
-  font-family: 'Roboto Slab', serif;
+  font-family: 'Roboto Slab', Georgia, serif;
 }
 
 .font-body {
@@ -62,39 +66,10 @@ body {
   line-height: 1.65;
 }
 
-/* Brand Button Styles with subtle 4px architectural border radius */
-button,
-input[type="button"],
-input[type="submit"],
-input[type="reset"] {
-  border-radius: 4px;
-}
-
-.btn-primary-red {
-  background-color: #C43030;
-  color: #FFFFFF;
-  border-radius: 4px;
-  transition: all 0.3s ease;
-}
-.btn-primary-red:hover {
-  background-color: #812425;
-}
-
-.btn-gold-accent {
-  background-color: #D4AF37;
-  color: #000000;
-  border-radius: 4px;
-  transition: all 0.3s ease;
-}
-.btn-gold-accent:hover {
-  filter: brightness(1.1);
-}
-
-/* Page Entry Slide-Up Animation */
 @keyframes pageSlideUp {
   0% {
     opacity: 0;
-    transform: translateY(32px);
+    transform: translateY(18px);
   }
   100% {
     opacity: 1;
@@ -103,8 +78,7 @@ input[type="reset"] {
 }
 
 .animate-slide-up {
-  animation: pageSlideUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
-  will-change: transform, opacity;
+  animation: pageSlideUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -115,3 +89,10 @@ input[type="reset"] {
   }
 }
 
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

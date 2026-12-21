@@ -4,11 +4,16 @@ import { AnimatePresence } from "framer-motion";
 import Navbar from "./Components/Navbar/Navbar.jsx";
 import Home from "./Pages/Home.jsx";
 import AboutPage from "./Pages/AboutPage.jsx";
+import AboutDetailPage from "./Pages/AboutDetailPage.jsx";
 import ProjectDetail from "./Pages/ProjectDetail.jsx";
 import PortfolioPage from "./Pages/PortfolioPage.jsx";
+import PortfolioOverviewPage from "./Pages/PortfolioOverviewPage.jsx";
 import ContactPage from "./Pages/ContactPage.jsx";
+import CareersPage from "./Pages/CareersPage.jsx";
 import ConstructionPage from "./Pages/ConstructionPage.jsx";
 import HospitalityPage from "./Pages/HospitalityPage.jsx";
+import DivisionDisciplinePage from "./Pages/DivisionDisciplinePage.jsx";
+import ExpertisePage from "./Pages/ExpertisePage.jsx";
 import NotFound from "./Pages/NotFound.jsx";
 import Footer from "./Components/Footer.jsx";
 import ConstructionLoader from "./Components/ConstructionLoader.jsx";
@@ -58,11 +63,36 @@ function App() {
           <Routes>
             <Route path="/" element={<Home isLoaded={!loading} />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/portfolio" element={<PortfolioPage />} />
-            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/about/:section" element={<AboutDetailPage />} />
             <Route path="/construction" element={<ConstructionPage />} />
+            <Route
+              path="/construction/:discipline"
+              element={<DivisionDisciplinePage division="construction" />}
+            />
             <Route path="/hospitality" element={<HospitalityPage />} />
+            <Route
+              path="/hospitality/:discipline"
+              element={<DivisionDisciplinePage division="hospitality" />}
+            />
+            <Route path="/expertise" element={<ExpertisePage />} />
+            <Route path="/expertise/:slug" element={<ExpertisePage />} />
+            <Route path="/projects" element={<PortfolioPage initialStatus="all" />} />
+            <Route
+              path="/projects/ongoing"
+              element={<PortfolioPage initialStatus="ongoing" />}
+            />
+            <Route
+              path="/projects/completed"
+              element={<PortfolioPage initialStatus="completed" />}
+            />
+            <Route
+              path="/projects/upcoming"
+              element={<PortfolioPage initialStatus="upcoming" />}
+            />
             <Route path="/projects/:id" element={<ProjectDetail />} />
+            <Route path="/portfolio" element={<PortfolioOverviewPage />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/careers" element={<CareersPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

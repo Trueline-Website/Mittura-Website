@@ -4,76 +4,187 @@
     "index": "01",
     "name": "CASA LUSSO",
     "category": "Retail",
+    "status": "completed",
     "location": "Al Barsha, Dubai",
     "type": "Luxury Furniture Showroom",
     "timeline": "Delivered 2023",
-    "scope": "Turnkey Fit-Out, Bespoke Joinery & Premium Marble Finishes",
-    "description": "A high-end interior fit-out project for a luxury furniture brand in Al Barsha, focusing on elegant display galleries, architectural lighting schemes, and sophisticated bespoke craftsmanship.",
-    "mainImage": "/projects/casa-lusso-main.png",
-    "gallery": ["/portfolio-bg.png", "/process-management.png", "/about-img.png"]
+    "scope": "Turnkey Fit-Out, Bespoke Joinery & Stone Facade",
+    "description": "Turnkey showroom and stone facade execution for Casa Lusso in Al Barsha, showcasing custom display galleries, architectural lighting, and bespoke interior finishes.",
+    "mainImage": "/mittura-projects/casa-lusso-2.png",
+    "gallery": [
+      "/mittura-projects/casa-lusso-2.png",
+      "/mittura-projects/casa-lusso-1.png",
+      "/mittura-projects/casa-lusso-3.png"
+    ]
   },
   {
     "id": 2,
     "index": "02",
     "name": "ETISALAT CORPORATE HUB",
     "category": "Commercial",
+    "status": "completed",
     "location": "Al Kifaf, Sheikh Zayed Road, Dubai",
     "type": "Telecom Facility & Corporate Office",
     "timeline": "Delivered 2022",
-    "scope": "Turnkey Fit-Out, Technical Infrastructure & MEP Integration",
-    "description": "Comprehensive turnkey fit-out and specialized MEP systems for a critical telecommunications hub, adhering to mission-critical operational standards and refined corporate aesthetics.",
-    "mainImage": "/projects/etisalat-main.png",
-    "gallery": ["/process-management.png", "/about-img.png", "/vision-img.png"]
+    "scope": "Turnkey Fit-Out, Acoustic Partitions & MEP Integration",
+    "description": "Comprehensive corporate interior fit-out and integrated MEP systems for Etisalat's Al Kifaf hub, combining glass acoustic partitions with high-precision workstation infrastructure.",
+    "mainImage": "/mittura-projects/etisalat-2.png",
+    "gallery": [
+      "/mittura-projects/etisalat-2.png",
+      "/mittura-projects/etisalat-1.png",
+      "/mittura-projects/etisalat-3.png",
+      "/mittura-projects/etisalat-4.png",
+      "/mittura-projects/etisalat-5.png"
+    ]
   },
   {
     "id": 3,
     "index": "03",
     "name": "THE 118",
     "category": "Residential",
+    "status": "completed",
     "location": "Downtown Dubai",
     "type": "Elite Residential Luxury",
     "timeline": "Delivered 2021",
     "scope": "Super-Prime Residential Finishes & Precision Joinery",
-    "description": "Ultra-luxury residential execution in the epicenter of Downtown Dubai, showcasing flawless architectural detailing, handcrafted European joinery, and private sanctuary engineering.",
-    "mainImage": "/projects/the118-main.png",
-    "gallery": ["/vision-img.png", "/why-img.png", "/about-img.png"]
+    "description": "Ultra-luxury residential execution in Downtown Dubai featuring Italian marble flooring, custom ceiling coves, bespoke joinery, and private suite interiors.",
+    "mainImage": "/mittura-projects/the118-1.png",
+    "gallery": [
+      "/mittura-projects/the118-1.png",
+      "/mittura-projects/the118-2.png",
+      "/mittura-projects/the118-3.png",
+      "/mittura-projects/the118-4.png"
+    ]
   },
   {
     "id": 4,
     "index": "04",
     "name": "ADRIA MEDICAL CENTER",
     "category": "Healthcare",
+    "status": "completed",
     "location": "Jumeirah, Dubai",
     "type": "Specialized Healthcare Facility",
     "timeline": "Delivered 2024",
-    "scope": "Clinical-Grade Sterile Environments & Specialized MEP",
-    "description": "Specialized healthcare facility in Jumeirah engineered to exacting clinical-grade standards, incorporating certified medical gas lines, specialized HVAC filtration, and hygienic architectural surfaces.",
-    "mainImage": "/projects/adria-main.png",
-    "gallery": ["/about-img.png", "/vision-img.png", "/why-img.png"]
+    "scope": "Clinical-Grade Fit-Out, Marble Reception & Specialized MEP",
+    "description": "Specialized healthcare center in Jumeirah built to strict clinical standards, featuring bespoke marble reception counters, hygienic finishes, and certified medical MEP systems.",
+    "mainImage": "/mittura-projects/adria-2.png",
+    "gallery": [
+      "/mittura-projects/adria-2.png",
+      "/mittura-projects/adria-1.png",
+      "/mittura-projects/adria-3.png",
+      "/mittura-projects/adria-4.png",
+      "/mittura-projects/adria-5.png"
+    ]
   },
   {
     "id": 5,
     "index": "05",
-    "name": "AKOYA OXYGEN & MIRA OASIS",
+    "name": "AKOYA OXYGEN",
     "category": "Residential",
+    "status": "completed",
     "location": "Dubai, UAE",
-    "type": "Master Community Infrastructure",
+    "type": "Master Community Residence",
     "timeline": "Delivered 2023",
-    "scope": "Civil Infrastructure, Community Works & Maintenance Governance",
-    "description": "Large-scale community infrastructure delivery and technical civil execution across Dubai's signature master-planned developments, ensuring long-term resilience and community connectivity.",
-    "mainImage": "/projects/akoya-main.png",
-    "gallery": ["/why-img.png", "/vision-img.png", "/about-img.png"]
+    "scope": "Turnkey Villa Interior, Custom Joinery & Lighting",
+    "description": "Turnkey residential execution in Akoya Oxygen featuring upholstered acoustic wall paneling, custom wardrobe joinery, and sculptural architectural lighting.",
+    "mainImage": "/mittura-projects/akoya-1.png",
+    "gallery": [
+      "/mittura-projects/akoya-1.png",
+      "/mittura-projects/akoya-2.png",
+      "/mittura-projects/akoya-3.png",
+      "/mittura-projects/akoya-4.png",
+      "/mittura-projects/akoya-5.png"
+    ]
   },
   {
     "id": 6,
     "index": "06",
+    "name": "MIRA OASIS",
+    "category": "Residential",
+    "status": "completed",
+    "location": "Dubai, UAE",
+    "type": "Community Civil & Landscape Works",
+    "timeline": "Delivered 2023",
+    "scope": "Hardscaping, Pathway Lighting & Civil Infrastructure",
+    "description": "Civil and landscape execution across Mira Oasis residences incorporating precision stone walkways, integrated outdoor lighting, and irrigation networks.",
+    "mainImage": "/mittura-projects/mira-1.png",
+    "gallery": [
+      "/mittura-projects/mira-1.png",
+      "/mittura-projects/mira-2.png",
+      "/mittura-projects/mira-3.png",
+      "/mittura-projects/mira-4.png"
+    ]
+  },
+  {
+    "id": 7,
+    "index": "07",
+    "name": "HSBC EXECUTIVE FIT-OUT",
+    "category": "Commercial",
+    "status": "completed",
+    "location": "Dubai, UAE",
+    "type": "Corporate Banking Environment",
+    "timeline": "Delivered 2022",
+    "scope": "High-Security Corporate Fit-Out, Fluted Oak & Marble Works",
+    "description": "Precision corporate fit-out for HSBC featuring fluted oak paneling, travertine stonework, matte-black sanitaryware, and integrated MEP systems.",
+    "mainImage": "/mittura-projects/hsbc-1.png",
+    "gallery": [
+      "/mittura-projects/hsbc-1.png",
+      "/mittura-projects/hsbc-2.png",
+      "/mittura-projects/hsbc-3.png",
+      "/mittura-projects/hsbc-4.png"
+    ]
+  },
+  {
+    "id": 8,
+    "index": "08",
+    "name": "SOCIALIZE DUBAI OFFICE",
+    "category": "Commercial",
+    "status": "completed",
+    "location": "Dubai, UAE",
+    "type": "Creative Agency Headquarters",
+    "timeline": "Delivered 2023",
+    "scope": "Open-Ceiling MEP, Glass Acoustic Suites & Custom Signage",
+    "description": "Contemporary agency headquarters combining exposed industrial MEP ceilings, frameless glass meeting pods, custom illuminated branding, and collaborative workspaces.",
+    "mainImage": "/mittura-projects/socialize-2.png",
+    "gallery": [
+      "/mittura-projects/socialize-2.png",
+      "/mittura-projects/socialize-1.png",
+      "/mittura-projects/socialize-3.png",
+      "/mittura-projects/socialize-4.png",
+      "/mittura-projects/socialize-5.png"
+    ]
+  },
+  {
+    "id": 9,
+    "index": "09",
+    "name": "PRIVATE LUXURY VILLA 1",
+    "category": "Residential",
+    "status": "ongoing",
+    "location": "Dubai, UAE",
+    "type": "Private Villa Interior & Ceiling",
+    "timeline": "In Progress • 2026",
+    "scope": "Bespoke Gypsum Ceilings, Brass Wall Inlays & Turnkey Fit-Out",
+    "description": "Ongoing private luxury villa execution highlighting sculpted circular gypsum ceiling coves, geometric metallic wall inlays, and bespoke lighting.",
+    "mainImage": "/mittura-projects/private-villa-2.png",
+    "gallery": [
+      "/mittura-projects/private-villa-2.png",
+      "/mittura-projects/private-villa-5.png",
+      "/mittura-projects/private-villa-3.png",
+      "/mittura-projects/private-villa-4.jpeg",
+      "/mittura-projects/private-villa-1.png"
+    ]
+  },
+  {
+    "id": 10,
+    "index": "10",
     "name": "SAJ DEVELOPMENT VILLA PROJECT",
     "category": "Residential",
+    "status": "ongoing",
     "location": "Dubai, UAE",
     "type": "Private Luxury Villa",
-    "timeline": "Awarded Project",
+    "timeline": "In Progress • 2026",
     "scope": "Turnkey Civil Construction, MEP & 24-Month Platinum Guarantee",
-    "description": "A villa project awarded to Mittura by SAJ Development. Mittura brings technical precision, our signature 24-Month Platinum Guarantee, and transparent milestone governance to its delivery.",
+    "description": "A villa project awarded to Mittura by SAJ Development, delivered with direct engineering governance and our 24-Month Platinum Guarantee.",
     "mainImage": "/projects/saj-villa-1.jpg",
     "images": [
       "/projects/saj-villa-1.jpg",
@@ -86,5 +197,41 @@
       "/projects/saj-villa-3.jpg"
     ],
     "isPlaceholder": false
+  },
+  {
+    "id": 11,
+    "index": "11",
+    "name": "PALM JUMEIRAH BOUTIQUE SUITES",
+    "category": "Hospitality",
+    "status": "upcoming",
+    "location": "Palm Jumeirah, Dubai",
+    "type": "Turnkey Hospitality & FF&E",
+    "timeline": "Mobilizing Q1 2027",
+    "scope": "Mock-Up Suites, Custom Joinery, FF&E Procurement & Fit-Out",
+    "description": "Upcoming luxury beachfront hospitality development encompassing custom guestroom suites, travertine lobby lounges, and full FF&E sourcing and installation.",
+    "mainImage": "/hero-villa.png",
+    "gallery": [
+      "/services/interior_1.png",
+      "/services/interiordesign_2.png",
+      "/generated/hospitality-joinery.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "index": "12",
+    "name": "DUBAI SOUTH MODULAR HUB",
+    "category": "Commercial",
+    "status": "upcoming",
+    "location": "Dubai South, UAE",
+    "type": "Modular & Infrastructure Facility",
+    "timeline": "Engineering Phase • 2027",
+    "scope": "Modular Prefabricated Units, Civil Foundations & Utility Infrastructure",
+    "description": "Upcoming rapid-deployment modular operations center and surrounding civil utility infrastructure engineered for accelerated delivery near Al Maktoum International.",
+    "mainImage": "/hero-terminal.png",
+    "gallery": [
+      "/generated/construction-modular.jpg",
+      "/generated/construction-infrastructure.jpg",
+      "/hero-bg-5.png"
+    ]
   }
 ]
