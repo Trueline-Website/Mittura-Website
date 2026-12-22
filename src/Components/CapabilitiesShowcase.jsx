@@ -121,7 +121,7 @@ export default function CapabilitiesShowcase() {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => handleGroupSwitch(key)}
-                  className={`group relative text-left px-7 py-6 sm:px-9 sm:py-7 transition-all duration-300 cursor-pointer flex items-center justify-between gap-6 ${
+                  className={`group relative text-left px-7 py-6 sm:px-9 sm:py-7 transition-all duration-300 cursor-pointer flex items-start justify-between gap-6 ${
                     idx === 0 ? "border-b md:border-b-0 md:border-r border-black/15" : ""
                   } ${
                     isActive
@@ -150,7 +150,7 @@ export default function CapabilitiesShowcase() {
                   </div>
 
                   <span
-                    className={`w-10 h-10 rounded-full border flex items-center justify-center shrink-0 transition-all duration-300 ${
+                    className={`w-10 h-10 rounded-full border flex items-center justify-center shrink-0 self-center transition-all duration-300 ${
                       isActive
                         ? "border-white/50 bg-white text-[#8b2626]"
                         : "border-black/15 text-black/60 group-hover:border-[#8b2626] group-hover:text-[#8b2626]"
@@ -208,9 +208,9 @@ export default function CapabilitiesShowcase() {
             })}
           </Reveal>
 
-          {/* CENTER: SQUARE ARCHITECTURAL IMAGE */}
-          <Reveal delay={0.1} className="lg:col-span-5 flex justify-center">
-            <div className="relative w-full max-w-[440px] aspect-square overflow-hidden bg-[#F7F7F7]">
+          {/* CENTER: ARCHITECTURAL IMAGE */}
+          <Reveal delay={0.1} className="lg:col-span-6 flex justify-center">
+            <div className="relative w-full aspect-[4/3] overflow-hidden bg-[#F7F7F7]">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={activeItem.image}
@@ -227,8 +227,8 @@ export default function CapabilitiesShowcase() {
           </Reveal>
 
           {/* RIGHT: MINIMAL EDITORIAL SERIF STATEMENT */}
-          <Reveal x={18} y={0} delay={0.15} className="lg:col-span-4">
-            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b2626] block mb-3">
+          <Reveal x={18} y={0} delay={0.15} className="lg:col-span-3">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b2626] block mb-2.5">
               {currentGroup.num} • {activeItem.label}
             </span>
             <AnimatePresence mode="wait">
@@ -238,7 +238,7 @@ export default function CapabilitiesShowcase() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={reduce ? { opacity: 0 } : { opacity: 0, y: -8 }}
                 transition={{ duration: 0.35 }}
-                className="font-editorial text-3xl sm:text-4xl font-normal text-black leading-[1.2] mb-7"
+                className="font-editorial text-xl sm:text-2xl font-normal text-black leading-[1.3] mb-6"
               >
                 {currentGroup.statement}
               </motion.h3>

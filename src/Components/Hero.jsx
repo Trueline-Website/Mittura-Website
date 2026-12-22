@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Phone, Mail, MapPin, Pause, Play } from "lucide-react";
+import { ArrowRight, Phone, Mail, MapPin } from "lucide-react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 
 const SLIDES = [
@@ -292,15 +292,6 @@ export default function Hero({ isLoaded = true }) {
             );
           })}
         </nav>
-
-        <button
-          type="button"
-          onClick={() => setIsPaused((p) => !p)}
-          aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
-          className="p-1.5 text-white/70 hover:text-white transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
-        >
-          {isPaused ? <Play className="w-3.5 h-3.5" /> : <Pause className="w-3.5 h-3.5" />}
-        </button>
       </div>
 
       <p className="sr-only" role="status" aria-live="polite">

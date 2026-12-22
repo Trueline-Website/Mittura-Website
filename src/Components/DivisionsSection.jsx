@@ -36,7 +36,7 @@ export default function DivisionsSection() {
             01 / OUR DIVISIONS
           </span>
           <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#1A1918] mb-3">
-            Two disciplines. One standard of excellence.
+            Two disciplines, one standard of excellence
           </h2>
           <p className="text-sm sm:text-base text-[#1A1918]/70 max-w-2xl">
             Move seamlessly from the built environment to the details that make a space exceptional.
@@ -140,7 +140,7 @@ export default function DivisionsSection() {
               CORE CAPABILITIES
             </span>
             <h4 className="font-heading text-2xl sm:text-3xl font-black mb-8">
-              Building with purpose.
+              Building with purpose
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-5">
               {constructionCapabilities.map((item) => (

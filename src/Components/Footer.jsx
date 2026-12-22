@@ -11,14 +11,12 @@ export default function Footer() {
       <div className="border-b border-white/20 py-20 lg:py-28 px-6 sm:px-12 lg:px-20">
         <Reveal className="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div>
-            <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/80 block mb-3">
+            <h2 className="font-editorial text-4xl sm:text-5xl lg:text-6xl font-normal text-white leading-[1.08] mb-3">
               Start a Conversation
-            </span>
-            <h2 className="font-editorial text-4xl sm:text-5xl lg:text-6xl font-normal text-white leading-[1.08]">
-              Building Excellence.
-              <br />
-              Delivering Trust.
             </h2>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-white/80">
+              Building Excellence. Delivering Trust.
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-4">

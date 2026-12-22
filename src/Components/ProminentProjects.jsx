@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import { Link } from "react-router-dom";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { ChevronLeft, ChevronRight, Pause, Play, ArrowUpRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
 import projectsData from "../data/projects.json";
 import { Reveal } from "./MotionPrimitives";
 
@@ -90,12 +90,12 @@ export default function ProminentProjects() {
     >
       {/* TOP HEADER + MINIMAL PILL FILTERS */}
       <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 mb-16 lg:mb-20">
-        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-8">
-          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-normal text-white leading-[1.12] max-w-md">
+        <Reveal className="flex flex-col items-center text-center gap-8">
+          <h2 className="font-editorial text-3xl sm:text-4xl lg:text-5xl font-normal text-white leading-[1.12]">
             Explore our Most Prominent Projects
           </h2>
 
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex flex-wrap items-center justify-center gap-2.5">
             {FILTERS.map((f) => {
               const isActive = activeFilter === f.key;
               return (
@@ -103,7 +103,7 @@ export default function ProminentProjects() {
                   key={f.key}
                   type="button"
                   onClick={() => handleFilterChange(f.key)}
-                  className={`relative px-5 py-2 rounded-full text-[11px] font-semibold uppercase tracking-[0.14em] border transition-colors cursor-pointer ${
+                  className={`relative px-5 py-2 rounded-[2px] text-[11px] font-semibold uppercase tracking-[0.14em] border transition-colors cursor-pointer ${
                     isActive
                       ? "border-white text-black"
                       : "bg-transparent border-white/50 text-white hover:border-white"
@@ -117,7 +117,7 @@ export default function ProminentProjects() {
                           ? { duration: 0 }
                           : { type: "spring", stiffness: 420, damping: 32 }
                       }
-                      className="absolute inset-0 rounded-full bg-white"
+                      className="absolute inset-0 rounded-[2px] bg-white"
                     />
                   )}
                   <span className="relative z-10">{f.label}</span>
@@ -268,15 +268,6 @@ export default function ProminentProjects() {
             className="w-9 h-9 rounded-full border border-white/40 hover:border-white hover:bg-white hover:text-black text-white inline-flex items-center justify-center transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-4 h-4" />
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setIsPaused((p) => !p)}
-            aria-label={isPaused ? "Play project slider" : "Pause project slider"}
-            className="w-9 h-9 rounded-full border border-white/40 hover:border-white hover:bg-white hover:text-black text-white inline-flex items-center justify-center transition-colors cursor-pointer"
-          >
-            {isPaused ? <Play className="w-3.5 h-3.5" /> : <Pause className="w-3.5 h-3.5" />}
           </button>
 
           <button
