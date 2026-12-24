@@ -203,6 +203,25 @@ export const NAVIGATION_ITEMS = [
     ],
   },
   {
+    id: "careers",
+    label: "Careers",
+    to: "/careers",
+    eyebrow: "Join Mittura",
+    headline: "Build Your Career With Us.",
+    description:
+      "Explore engineering, project management, and hospitality FF&E opportunities across our Dubai operations.",
+    featuredImage: "/generated/careers-team.jpg",
+    featuredCaption: "Engineering • Fit-Out • Hospitality FF&E",
+    layout: "list",
+    links: [
+      {
+        label: "Open Positions",
+        to: "/careers",
+        description: "View current openings and submit your CV.",
+      },
+    ],
+  },
+  {
     id: "contact",
     label: "Contact",
     to: "/contact",

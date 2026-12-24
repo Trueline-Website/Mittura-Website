@@ -197,41 +197,5 @@
       "/projects/saj-villa-3.jpg"
     ],
     "isPlaceholder": false
-  },
-  {
-    "id": 11,
-    "index": "11",
-    "name": "PALM JUMEIRAH BOUTIQUE SUITES",
-    "category": "Hospitality",
-    "status": "upcoming",
-    "location": "Palm Jumeirah, Dubai",
-    "type": "Turnkey Hospitality & FF&E",
-    "timeline": "Mobilizing Q1 2027",
-    "scope": "Mock-Up Suites, Custom Joinery, FF&E Procurement & Fit-Out",
-    "description": "Upcoming luxury beachfront hospitality development encompassing custom guestroom suites, travertine lobby lounges, and full FF&E sourcing and installation.",
-    "mainImage": "/hero-villa.png",
-    "gallery": [
-      "/services/interior_1.png",
-      "/services/interiordesign_2.png",
-      "/generated/hospitality-joinery.jpg"
-    ]
-  },
-  {
-    "id": 12,
-    "index": "12",
-    "name": "DUBAI SOUTH MODULAR HUB",
-    "category": "Commercial",
-    "status": "upcoming",
-    "location": "Dubai South, UAE",
-    "type": "Modular & Infrastructure Facility",
-    "timeline": "Engineering Phase • 2027",
-    "scope": "Modular Prefabricated Units, Civil Foundations & Utility Infrastructure",
-    "description": "Upcoming rapid-deployment modular operations center and surrounding civil utility infrastructure engineered for accelerated delivery near Al Maktoum International.",
-    "mainImage": "/hero-terminal.png",
-    "gallery": [
-      "/generated/construction-modular.jpg",
-      "/generated/construction-infrastructure.jpg",
-      "/hero-bg-5.png"
-    ]
   }
 ]

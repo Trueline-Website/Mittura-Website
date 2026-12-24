@@ -98,13 +98,13 @@ export default function PortfolioPage({ initialStatus = "all" }) {
             })}
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-nowrap items-center gap-2 overflow-x-auto">
             {categories.map((cat) => (
               <button
                 key={cat}
                 type="button"
                 onClick={() => setActiveCategory(cat)}
-                className={`px-3.5 py-1.5 text-[11px] uppercase tracking-[0.12em] border transition-colors cursor-pointer ${
+                className={`px-3 py-1.5 text-[11px] uppercase tracking-[0.12em] border transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
                   activeCategory === cat
                     ? "bg-[#8b2626] border-[#8b2626] text-white"
                     : "bg-white border-black/15 text-black hover:border-[#8b2626]"

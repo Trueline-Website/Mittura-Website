@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, CheckCircle2, Send } from "lucide-react";
+import { Phone, Mail, MapPin, CheckCircle2, Send, ArrowRight } from "lucide-react";
+import { CAREERS_OPENINGS } from "../data/sitePagesData";
 import { HeroTextMotion, Reveal, StaggerGrid, StaggerItem } from "../Components/MotionPrimitives";
 
 export default function ContactPage() {
@@ -220,6 +221,47 @@ export default function ContactPage() {
             </form>
           )}
         </Reveal>
+      </section>
+
+      {/* CAREERS SECTION INSIDE CONTACT PAGE */}
+      <section id="careers" className="border-t border-black/10 py-20 lg:py-24 px-6 sm:px-12 lg:px-20 bg-[#F7F7F7]">
+        <div className="max-w-5xl mx-auto">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8b2626] block mb-2">
+                Join Our Team
+              </span>
+              <h2 className="font-editorial text-3xl sm:text-4xl font-normal text-black">
+                Careers at Mittura
+              </h2>
+            </div>
+            <Link
+              to="/careers"
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#8b2626] hover:text-black transition-colors"
+            >
+              <span>View All Openings &amp; Apply</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {CAREERS_OPENINGS.slice(0, 4).map((role) => (
+              <Link
+                key={role.title}
+                to="/careers"
+                className="bg-white border border-black/10 p-5 hover:border-[#8b2626] transition-colors flex items-center justify-between gap-4"
+              >
+                <div>
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-[#8b2626] block mb-1">
+                    {role.department} &bull; {role.location}
+                  </span>
+                  <h3 className="text-sm font-bold text-black">{role.title}</h3>
+                </div>
+                <ArrowRight className="w-4 h-4 text-black/40 shrink-0" />
+              </Link>
+            ))}
+          </div>
+        </div>
       </section>
     </div>
   );
