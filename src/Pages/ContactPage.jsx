@@ -29,9 +29,9 @@ export default function ContactPage() {
   return (
     <div className="w-full bg-white text-black font-sans antialiased">
       {/* COMPACT HERO BANNER */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
         <img
-          src="/photo1.jpeg"
+          src="/hero-bg-5.jpg"
           alt="Contact Mittura Dubai"
           className="absolute inset-0 w-full h-full object-cover opacity-45"
         />
@@ -53,7 +53,7 @@ export default function ContactPage() {
       </section>
 
       {/* MINIMAL ASYMMETRIC CONTACT DIRECTORY */}
-      <section className="py-24 lg:py-36 bg-white border-b border-black/10">
+      <section className="py-16 sm:py-24 lg:py-36 bg-white border-b border-black/10">
         <div className="max-w-5xl mx-auto px-6 sm:px-12 lg:px-20 grid grid-cols-1 md:grid-cols-12 gap-14 items-start">
           <Reveal x={-18} y={0} className="md:col-span-5">
             <h2 className="font-editorial text-3xl sm:text-4xl font-normal text-black">
@@ -103,19 +103,37 @@ export default function ContactPage() {
                 </p>
               </div>
             </StaggerItem>
+
+            <StaggerItem className="flex items-start gap-4">
+              <MapPin className="w-5 h-5 text-[#8b2626] stroke-[1.5] mt-1 shrink-0" />
+              <div>
+                <span className="font-editorial text-xl text-black/55 block mb-0.5">
+                  Abu Dhabi Office
+                </span>
+                <p className="text-sm text-black leading-relaxed">
+                  ADCP Tower C, Office No. 2103, Al Zahiyah, Abu Dhabi, PO Box. 54471
+                </p>
+                <a
+                  href="tel:026444867"
+                  className="inline-block text-sm font-medium text-black hover:text-[#8b2626] transition-colors mt-1"
+                >
+                  Tel: 026444867
+                </a>
+              </div>
+            </StaggerItem>
           </StaggerGrid>
         </div>
       </section>
 
       {/* CLEAN MINIMAL INQUIRY FORM */}
-      <section className="py-24 lg:py-36 bg-[#F7F7F7]">
+      <section className="py-16 sm:py-24 lg:py-36 bg-[#F7F7F7]">
         <Reveal className="max-w-3xl mx-auto px-6 sm:px-12">
           <div className="mb-12">
             <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b2626] block mb-2">
               Project Inquiry
             </span>
             <h2 className="font-editorial text-3xl sm:text-4xl font-normal text-black">
-              Discuss your project with us
+              Tell us about your project
             </h2>
           </div>
 
@@ -123,10 +141,10 @@ export default function ContactPage() {
             <div className="p-8 bg-white border border-black/15">
               <div className="flex items-center gap-2.5 text-black font-editorial text-2xl mb-2">
                 <CheckCircle2 className="w-5 h-5 text-[#8b2626]" />
-                <span>Inquiry Received</span>
+                <span>Message Sent</span>
               </div>
               <p className="text-sm text-black/65 mb-5">
-                Thank you. Our Dubai commercial team will respond within one business day.
+                Thanks for reaching out. Someone from our Dubai office will get back to you within one working day.
               </p>
               <button
                 type="button"
@@ -137,7 +155,7 @@ export default function ContactPage() {
               </button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="space-y-7 bg-white p-10 sm:p-12 border border-black/10">
+            <form onSubmit={handleSubmit} className="space-y-7 bg-white p-6 sm:p-10 lg:p-12 border border-black/10">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <label className="block text-[11px] font-semibold uppercase tracking-[0.14em] text-black/70 mb-2">

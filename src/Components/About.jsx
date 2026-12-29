@@ -53,7 +53,7 @@ export default function About() {
               {/* Primary Stacked Image: Engineer reviewing blueprints on site */}
               <div className="relative aspect-[4/5] bg-[#F5F5F5] overflow-hidden border border-slate-200 shadow-md group">
                 <img
-                  src="/hero-engineer.png"
+                  src="/hero-engineer.jpg"
                   alt="Mittura Engineer reviewing blueprints on-site"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -78,7 +78,7 @@ export default function About() {
                 className="hidden sm:block absolute -bottom-10 -right-8 w-56 aspect-[4/3] bg-white p-2 border border-slate-200 shadow-2xl"
               >
                 <img
-                  src="/process-management.png"
+                  src="/process-management.jpg"
                   alt="Precision construction execution"
                   className="w-full h-full object-cover"
                 />

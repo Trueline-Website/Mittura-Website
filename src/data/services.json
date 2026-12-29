@@ -13,9 +13,9 @@
       "Concrete Repair, Flooring & Waterproofing"
     ],
     "images": [
-      "/services/construction_1.png",
-      "/services/construction_2.png",
-      "/services/construction_3.png"
+      "/services/construction_1.jpg",
+      "/services/construction_2.jpg",
+      "/services/construction_3.jpg"
     ]
   },
   {
@@ -32,9 +32,9 @@
       "Gypsum Partitions & Integrated Ceilings"
     ],
     "images": [
-      "/services/fitout_1.png",
-      "/services/fitout_2.png",
-      "/services/fitout_3.png"
+      "/services/fitout_1.jpg",
+      "/services/fitout_2.jpg",
+      "/services/fitout_3.jpg"
     ]
   },
   {
@@ -51,9 +51,9 @@
       "DEWA, DCD & Authority Approvals Management"
     ],
     "images": [
-      "/services/mep_1.png",
-      "/services/mep_2.png",
-      "/services/mep_3.png"
+      "/services/mep_1.jpg",
+      "/services/mep_2.jpg",
+      "/services/mep_3.jpg"
     ]
   },
   {
@@ -70,9 +70,9 @@
       "Acoustic Insulation & Solar Control Facades"
     ],
     "images": [
-      "/services/aluminum_1.png",
-      "/services/aluminum_2.png",
-      "/services/aluminum_3.png"
+      "/services/aluminum_1.jpg",
+      "/services/aluminum_2.jpg",
+      "/services/aluminum_3.jpg"
     ]
   }
 ]

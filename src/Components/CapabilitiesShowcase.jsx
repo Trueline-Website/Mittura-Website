@@ -9,22 +9,22 @@ const GROUPS = {
     num: "01",
     title: "Construction & Contracting",
     subtitle: "Civil • Interiors • MEP • Modular • Infrastructure",
-    statement: "Pioneering Distinction across Portfolios. Transforming Ideas into Reality.",
+    statement: "From groundworks to final handover, one team managing every trade on site.",
     items: [
       {
         label: "CIVIL",
         to: "/construction/civil",
-        image: "/services/construction_1.png",
+        image: "/services/construction_1.jpg",
       },
       {
         label: "INTERIORS",
         to: "/construction/interiors",
-        image: "/mittura-projects/etisalat-1.png",
+        image: "/mittura-projects/etisalat-1.jpg",
       },
       {
         label: "MEP",
         to: "/construction/mep",
-        image: "/services/mep_2.png",
+        image: "/services/mep_2.jpg",
       },
       {
         label: "MODULAR",
@@ -42,12 +42,12 @@ const GROUPS = {
     num: "02",
     title: "Hospitality & FF&E",
     subtitle: "Bespoke Interior • Joinery • F&B Lounge & Fitout • Turnkey Hospitality",
-    statement: "Curating Bespoke Interiors. Elevating Every Guest Experience.",
+    statement: "Thoughtful hotel rooms, dining spaces, and custom joinery built for daily use.",
     items: [
       {
         label: "BESPOKE INTERIOR",
         to: "/hospitality/bespoke-interior",
-        image: "/mittura-projects/akoya-2.png",
+        image: "/mittura-projects/akoya-2.jpg",
       },
       {
         label: "JOINERY",
@@ -62,7 +62,7 @@ const GROUPS = {
       {
         label: "TURNKEY HOSPITALITY",
         to: "/hospitality/turnkey-hospitality",
-        image: "/mittura-projects/private-villa-3.png",
+        image: "/mittura-projects/private-villa-brass-wall.jpg",
       },
     ],
   },
@@ -84,33 +84,15 @@ export default function CapabilitiesShowcase() {
   return (
     <section
       id="divisions"
-      className="w-full bg-white text-black py-28 lg:py-40 px-6 sm:px-12 lg:px-20 xl:px-28 select-none"
+      className="w-full bg-white text-black py-16 sm:py-24 lg:py-36 px-5 sm:px-8 lg:px-12 select-none"
     >
-      <div className="max-w-7xl mx-auto">
-        {/* ALIGNED SECTION HEADER & DIVISION SELECTOR */}
-        <Reveal className="mb-16 lg:mb-20">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-            <div>
-              <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8b2626] block mb-2.5">
-                Core Divisions
-              </span>
-              <h2 className="font-editorial text-3xl sm:text-4xl font-normal text-black">
-                Two Specialized Pillars
-              </h2>
-            </div>
-            <Link
-              to="/portfolio"
-              className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-black hover:text-[#8b2626] transition-colors group"
-            >
-              <span>Explore Full Portfolio</span>
-              <ArrowRight className="w-3.5 h-3.5 text-[#8b2626] group-hover:translate-x-1 transition-transform" />
-            </Link>
-          </div>
-
+      <div className="max-w-[1440px] mx-auto">
+        {/* ALIGNED DIVISION SELECTOR */}
+        <Reveal className="mb-10 sm:mb-14 lg:mb-20">
           <div
             role="tablist"
             aria-label="Mittura Divisions"
-            className="grid grid-cols-1 md:grid-cols-2 border border-black/15"
+            className="grid grid-cols-1 lg:grid-cols-2 border border-black/15"
           >
             {Object.entries(GROUPS).map(([key, grp], idx) => {
               const isActive = groupKey === key;
@@ -121,27 +103,20 @@ export default function CapabilitiesShowcase() {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => handleGroupSwitch(key)}
-                  className={`group relative text-left px-7 py-6 sm:px-9 sm:py-7 transition-all duration-300 cursor-pointer flex items-start justify-between gap-6 ${
-                    idx === 0 ? "border-b md:border-b-0 md:border-r border-black/15" : ""
+                  className={`group relative text-left px-6 py-6 xl:px-8 xl:py-7 transition-all duration-300 cursor-pointer flex items-center justify-between gap-4 ${
+                    idx === 0 ? "border-b lg:border-b-0 lg:border-r border-black/15" : ""
                   } ${
                     isActive
                       ? "bg-mittura-gradient text-white"
                       : "bg-white text-black hover:bg-[#F7F7F7]"
                   }`}
                 >
-                  <div>
-                    <span
-                      className={`text-[11px] font-semibold uppercase tracking-[0.22em] block mb-1.5 ${
-                        isActive ? "text-white/80" : "text-[#8b2626]"
-                      }`}
-                    >
-                      Division {grp.num}
-                    </span>
-                    <span className="font-editorial text-2xl sm:text-[26px] font-normal block leading-snug">
-                      {grp.title}
+                  <div className="min-w-0">
+                    <span className="font-editorial text-xl sm:text-2xl xl:text-[26px] font-normal block leading-snug sm:whitespace-nowrap">
+                      {grp.num}. {grp.title}
                     </span>
                     <span
-                      className={`text-[11px] uppercase tracking-[0.12em] mt-1.5 block ${
+                      className={`text-[10px] xl:text-[11px] uppercase tracking-[0.06em] xl:tracking-[0.09em] mt-2 block lg:whitespace-nowrap ${
                         isActive ? "text-white/75" : "text-black/55"
                       }`}
                     >
@@ -150,7 +125,7 @@ export default function CapabilitiesShowcase() {
                   </div>
 
                   <span
-                    className={`w-10 h-10 rounded-full border flex items-center justify-center shrink-0 self-center transition-all duration-300 ${
+                    className={`w-9 h-9 xl:w-10 xl:h-10 rounded-none border flex items-center justify-center shrink-0 self-center transition-all duration-300 ${
                       isActive
                         ? "border-white/50 bg-white text-[#8b2626]"
                         : "border-black/15 text-black/60 group-hover:border-[#8b2626] group-hover:text-[#8b2626]"
@@ -169,7 +144,7 @@ export default function CapabilitiesShowcase() {
         </Reveal>
 
         {/* 3-Column Editorial Showcase aligned to the division cards above */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-14 items-center">
           {/* LEFT: INTERACTIVE DISCIPLINE LIST */}
           <Reveal x={-18} y={0} className="lg:col-span-3 flex flex-col items-stretch border-t border-black/10">
             {currentGroup.items.map((item, idx) => {
@@ -216,6 +191,8 @@ export default function CapabilitiesShowcase() {
                   key={activeItem.image}
                   src={activeItem.image}
                   alt={activeItem.label}
+                  loading="lazy"
+                  decoding="async"
                   initial={reduce ? { opacity: 1 } : { opacity: 0, scale: 1.05 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.98 }}

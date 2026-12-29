@@ -11,9 +11,9 @@ export default function PortfolioOverviewPage() {
   return (
     <div className="w-full bg-white text-black font-sans antialiased select-none">
       {/* COMPACT HERO BANNER */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden flex items-end pb-14 pt-28">
         <img
-          src="/services/aluminum_2.png"
+          src="/services/aluminum_2.jpg"
           alt="Mittura Portfolio"
           className="absolute inset-0 w-full h-full object-cover opacity-45"
         />
@@ -35,7 +35,7 @@ export default function PortfolioOverviewPage() {
 
       {/* QUICK DIVISION JUMP BAR */}
       <div className="w-full bg-white border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto no-scrollbar">
           <span className="text-xs uppercase tracking-[0.14em] pb-1 border-b border-[#8b2626] text-[#8b2626] font-semibold whitespace-nowrap">
             Overview
           </span>
@@ -52,17 +52,17 @@ export default function PortfolioOverviewPage() {
       </div>
 
       {/* INTRO + DIVISIONS */}
-      <section className="py-24 lg:py-36 bg-white">
+      <section className="py-16 sm:py-24 lg:py-36 bg-white">
         <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
           <Reveal className="max-w-2xl mb-20">
             <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b2626] block mb-3">
               Two Divisions • One Standard
             </span>
             <h2 className="font-editorial text-3xl sm:text-5xl font-normal text-black leading-[1.15] mb-5">
-              Integrated Contracting &amp; Bespoke Hospitality.
+              Construction Contracting &amp; Hospitality Interiors.
             </h2>
             <p className="text-sm sm:text-base text-black/70 leading-relaxed">
-              Every project is executed under unified leadership across structural civil engineering, MEP systems, modular builds, and 5-star FF&amp;E interiors across the UAE.
+              Every project is run by one accountable team across structural civil works, MEP services, modular buildings, and hotel fit-outs across the UAE.
             </p>
           </Reveal>
 
@@ -99,7 +99,7 @@ export default function PortfolioOverviewPage() {
                           <img
                             src={discipline.image}
                             alt={discipline.label}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            decoding="async" loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                           />
                         </div>
                         <span className="text-[10px] font-sans text-[#8b2626] block mb-1">

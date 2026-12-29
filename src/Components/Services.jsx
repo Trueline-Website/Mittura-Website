@@ -104,7 +104,7 @@ export default function Services() {
                       {/* Main Featured Photo */}
                       <div className="relative aspect-[16/10] overflow-hidden bg-[#F5F5F5] border border-slate-200 shadow-sm">
                         <img
-                          src={service.images?.[0] || "/services/construction_1.png"}
+                          src={service.images?.[0] || "/services/construction_1.jpg"}
                           alt={service.title}
                           className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
                         />

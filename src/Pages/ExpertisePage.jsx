@@ -17,9 +17,9 @@ export default function ExpertisePage() {
   return (
     <div className="w-full bg-white text-black font-sans antialiased">
       {/* COMPACT HERO */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
         <img
-          src={activePillar ? activePillar.heroImage : "/workforce/engineers.png"}
+          src={activePillar ? activePillar.bannerImage || activePillar.heroImage : "/photo5.jpeg"}
           alt={activePillar ? activePillar.title : "Our Expertise"}
           className="absolute inset-0 w-full h-full object-cover opacity-45"
         />
@@ -52,7 +52,7 @@ export default function ExpertisePage() {
 
       {/* PILLAR SWITCHER */}
       <div className="w-full bg-white border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto no-scrollbar">
           <Link
             to="/expertise"
             aria-current={!slug ? "page" : undefined}
@@ -86,7 +86,7 @@ export default function ExpertisePage() {
 
       {/* BODY */}
       {activePillar ? (
-        <section className="py-24 lg:py-36">
+        <section className="py-16 sm:py-24 lg:py-36">
           <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-start">
             <Reveal key={`left-${activePillar.slug}`} x={-18} y={0} className="lg:col-span-6">
               <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b2626] block mb-3">
@@ -120,16 +120,16 @@ export default function ExpertisePage() {
             <Reveal key={`right-${activePillar.slug}`} x={18} y={0} delay={0.1} className="lg:col-span-6">
               <div className="aspect-[4/3] overflow-hidden bg-[#F7F7F7] group">
                 <img
-                  src={activePillar.heroImage}
+                  src={activePillar.detailImage || activePillar.heroImage}
                   alt={activePillar.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  decoding="async" loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </Reveal>
           </div>
         </section>
       ) : (
-        <section className="py-24 lg:py-36">
+        <section className="py-16 sm:py-24 lg:py-36">
           <StaggerGrid className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-16">
             {pillarList.map((pillar) => (
               <StaggerItem key={pillar.slug}>
@@ -138,7 +138,7 @@ export default function ExpertisePage() {
                     <img
                       src={pillar.heroImage}
                       alt={pillar.title}
-                      className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
+                      decoding="async" loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                   <span className="text-[10px] font-sans text-[#8b2626] block mb-1">

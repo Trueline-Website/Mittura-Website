@@ -190,7 +190,7 @@ const WhyMittura = () => {
               className="relative w-full aspect-[4/5] lg:h-[75vh] rounded-sm overflow-hidden shadow-2xl group"
             >
               <img
-                src="/why-img.png"
+                src="/why-img.jpg"
                 alt="Construction Team"
                 className="absolute inset-0 w-full h-full object-cover grayscale-[0.3] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-110"
               />

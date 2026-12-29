@@ -23,7 +23,7 @@ export default function AboutDetailPage() {
   return (
     <div className="w-full bg-white text-black font-sans antialiased">
       {/* COMPACT HERO */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
         <img
           src={page.heroImage}
           alt={page.title}
@@ -51,7 +51,7 @@ export default function AboutDetailPage() {
 
       {/* SUB-NAV */}
       <div className="w-full bg-white border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto no-scrollbar">
           <Link
             to="/about"
             className="text-xs uppercase tracking-[0.14em] pb-1 border-b border-transparent text-black/60 hover:text-black whitespace-nowrap"
@@ -79,7 +79,7 @@ export default function AboutDetailPage() {
       </div>
 
       {/* MINIMAL CONTENT */}
-      <section className="py-24 lg:py-36 bg-white">
+      <section className="py-16 sm:py-24 lg:py-36 bg-white">
         <div className="max-w-6xl mx-auto px-6 sm:px-12 lg:px-20">
           <Reveal key={`intro-${page.slug}`} className="mb-20">
             <h2 className="font-editorial text-3xl sm:text-5xl font-normal text-black mb-6">
@@ -130,7 +130,7 @@ export default function AboutDetailPage() {
 
           {page.vision && page.mission && (
             <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-20">
-              <StaggerItem className="p-10 sm:p-12 bg-mittura-gradient text-white">
+              <StaggerItem className="p-6 sm:p-10 lg:p-12 bg-mittura-gradient text-white">
                 <span className="text-[11px] font-sans text-white/80 uppercase tracking-[0.2em] block mb-4">
                   {page.vision.code} • Vision
                 </span>
@@ -138,7 +138,7 @@ export default function AboutDetailPage() {
                   {page.vision.statement}
                 </p>
               </StaggerItem>
-              <StaggerItem className="p-10 sm:p-12 bg-white text-black border border-[#8b2626]">
+              <StaggerItem className="p-6 sm:p-10 lg:p-12 bg-white text-black border border-[#8b2626]">
                 <span className="text-[11px] font-sans text-[#8b2626] uppercase tracking-[0.2em] block mb-4">
                   {page.mission.code} • Mission
                 </span>

@@ -165,16 +165,14 @@ export default function Navbar() {
         ref={headerRef}
         onMouseLeave={scheduleCloseMenu}
         onBlur={handleHeaderBlur}
-        className={`fixed inset-x-0 top-0 z-50 w-full transition-all duration-300 font-sans ${
-          isTransparentOverHero
-            ? "bg-gradient-to-b from-[#1E0809]/45 to-transparent text-white"
-            : "bg-white/95 backdrop-blur-md text-black border-b border-black/10"
-        }`}
+        className={`fixed inset-x-0 top-0 z-50 w-full transition-all duration-300 font-sans ${isTransparentOverHero
+          ? "bg-gradient-to-b from-[#1E0809]/45 to-transparent text-white"
+          : "bg-white/95 backdrop-blur-md text-black border-b border-black/10"
+          }`}
       >
         <div
-          className={`w-full px-6 sm:px-10 lg:px-16 xl:px-24 transition-all duration-300 ${
-            scrolled ? "py-3" : "py-4"
-          }`}
+          className={`w-full px-6 sm:px-10 lg:px-16 xl:px-24 transition-all duration-300 ${scrolled ? "py-3" : "py-4"
+            }`}
         >
           <div className="flex items-center justify-between gap-6">
             {/* LOGO */}
@@ -222,13 +220,12 @@ export default function Navbar() {
                         aria-current={isCurrent ? "page" : undefined}
                         onClick={closeAllMenus}
                         onFocus={() => setHoveredId(item.id)}
-                        className={`navbar-focus-ring inline-block relative py-2 text-[12px] font-medium tracking-[0.14em] uppercase transition-colors duration-200 cursor-pointer whitespace-nowrap ${
-                          isOpen || isCurrent
-                            ? "text-[#8b2626] font-semibold"
-                            : isTransparentOverHero
+                        className={`navbar-focus-ring inline-block relative py-2 text-[12px] font-medium tracking-[0.14em] uppercase transition-colors duration-200 cursor-pointer whitespace-nowrap ${isOpen || isCurrent
+                          ? "text-[#8b2626] font-semibold"
+                          : isTransparentOverHero
                             ? "text-white/95 hover:text-white"
                             : "text-black/85 hover:text-[#8b2626]"
-                        }`}
+                          }`}
                       >
                         {item.label}
 
@@ -254,24 +251,25 @@ export default function Navbar() {
             <div className="hidden lg:flex items-center gap-5 shrink-0">
               <a
                 href="tel:+97142800334"
-                className={`navbar-focus-ring inline-flex items-center gap-1.5 text-[11px] font-medium tracking-[0.1em] transition-colors whitespace-nowrap ${
-                  isTransparentOverHero
-                    ? "text-white/90 hover:text-white"
-                    : "text-black/75 hover:text-[#8b2626]"
-                }`}
+                className={`navbar-focus-ring inline-flex items-center gap-1.5 text-[11px] font-medium tracking-[0.1em] transition-colors whitespace-nowrap ${isTransparentOverHero
+                  ? "text-white/90 hover:text-white"
+                  : "text-black/75 hover:text-[#8b2626]"
+                  }`}
               >
-                <Phone className="w-3.5 h-3.5 text-[#8b2626]" />
+                <Phone
+                  className={`w-3.5 h-3.5 ${isTransparentOverHero ? "text-white" : "text-[#8b2626]"
+                    }`}
+                />
                 <span>+971 4 280 0334</span>
               </a>
 
               <Link
                 to="/contact"
                 onClick={closeAllMenus}
-                className={`navbar-focus-ring px-4 py-2 text-[11px] font-semibold tracking-[0.14em] uppercase border transition-colors ${
-                  isTransparentOverHero
-                    ? "border-white/70 text-white hover:bg-white hover:text-black"
-                    : "border-[#8b2626] bg-mittura-gradient text-white hover:bg-[#40181A]"
-                }`}
+                className={`navbar-focus-ring px-4 py-2 text-[11px] font-semibold tracking-[0.14em] uppercase border transition-colors ${isTransparentOverHero
+                  ? "border-white/70 text-white hover:bg-white hover:text-black"
+                  : "border-[#8b2626] bg-mittura-gradient text-white hover:bg-[#40181A]"
+                  }`}
               >
                 Inquire
               </Link>
@@ -281,12 +279,14 @@ export default function Navbar() {
             <div className="flex items-center gap-2 lg:hidden">
               <a
                 href="tel:+97142800334"
-                className={`p-2 ${
-                  isTransparentOverHero ? "text-white" : "text-black"
-                }`}
+                className={`p-2 ${isTransparentOverHero ? "text-white" : "text-black"
+                  }`}
                 aria-label="Call Mittura"
               >
-                <Phone className="w-4 h-4 text-[#8b2626]" />
+                <Phone
+                  className={`w-4 h-4 ${isTransparentOverHero ? "text-white" : "text-[#8b2626]"
+                    }`}
+                />
               </a>
               <button
                 type="button"
@@ -296,11 +296,10 @@ export default function Navbar() {
                 aria-label={
                   mobileOpen ? "Close navigation menu" : "Open navigation menu"
                 }
-                className={`navbar-focus-ring p-2 transition-colors ${
-                  isTransparentOverHero
-                    ? "text-white"
-                    : "text-black hover:text-[#8b2626]"
-                }`}
+                className={`navbar-focus-ring p-2 transition-colors ${isTransparentOverHero
+                  ? "text-white"
+                  : "text-black hover:text-[#8b2626]"
+                  }`}
               >
                 {mobileOpen ? (
                   <X className="w-5 h-5" />
@@ -369,11 +368,10 @@ export default function Navbar() {
                                       ? "page"
                                       : undefined
                                   }
-                                  className={`navbar-focus-ring inline-block text-[12px] tracking-[0.12em] uppercase transition-colors ${
-                                    location.pathname === sub.to
-                                      ? "text-[#8b2626] font-semibold"
-                                      : "text-black/70 hover:text-black font-medium"
-                                  }`}
+                                  className={`navbar-focus-ring inline-block text-[12px] tracking-[0.12em] uppercase transition-colors ${location.pathname === sub.to
+                                    ? "text-[#8b2626] font-semibold"
+                                    : "text-black/70 hover:text-black font-medium"
+                                    }`}
                                 >
                                   {sub.label}
                                 </Link>
@@ -400,11 +398,10 @@ export default function Navbar() {
                               to={sub.to}
                               onClick={closeAllMenus}
                               aria-current={isActiveLink ? "page" : undefined}
-                              className={`navbar-focus-ring inline-block text-[12px] tracking-[0.12em] uppercase transition-colors ${
-                                isActiveLink
-                                  ? "text-[#8b2626] font-semibold"
-                                  : "text-black/70 hover:text-black font-medium"
-                              }`}
+                              className={`navbar-focus-ring inline-block text-[12px] tracking-[0.12em] uppercase transition-colors ${isActiveLink
+                                ? "text-[#8b2626] font-semibold"
+                                : "text-black/70 hover:text-black font-medium"
+                                }`}
                             >
                               {sub.label}
                             </Link>
@@ -462,9 +459,8 @@ export default function Navbar() {
                       <Link
                         to={item.to}
                         onClick={() => setMobileOpen(false)}
-                        className={`flex-1 py-3 text-left text-xs font-semibold uppercase tracking-[0.14em] ${
-                          isCurrent ? "text-[#8b2626]" : "text-black"
-                        }`}
+                        className={`flex-1 py-3 text-left text-xs font-semibold uppercase tracking-[0.14em] ${isCurrent ? "text-[#8b2626]" : "text-black"
+                          }`}
                       >
                         {item.label}
                       </Link>
@@ -478,11 +474,10 @@ export default function Navbar() {
                         className="p-3 cursor-pointer"
                       >
                         <ChevronDown
-                          className={`w-4 h-4 transition-transform duration-200 ${
-                            isExpanded
-                              ? "rotate-180 text-[#8b2626]"
-                              : "text-black/40"
-                          }`}
+                          className={`w-4 h-4 transition-transform duration-200 ${isExpanded
+                            ? "rotate-180 text-[#8b2626]"
+                            : "text-black/40"
+                            }`}
                         />
                       </button>
                     </div>
@@ -538,11 +533,10 @@ export default function Navbar() {
                                   <Link
                                     to={sub.to}
                                     onClick={() => setMobileOpen(false)}
-                                    className={`block py-1 text-[11px] uppercase tracking-[0.12em] ${
-                                      location.pathname === sub.to
-                                        ? "text-[#8b2626] font-semibold"
-                                        : "text-black/70 hover:text-[#8b2626]"
-                                    }`}
+                                    className={`block py-1 text-[11px] uppercase tracking-[0.12em] ${location.pathname === sub.to
+                                      ? "text-[#8b2626] font-semibold"
+                                      : "text-black/70 hover:text-[#8b2626]"
+                                      }`}
                                   >
                                     {sub.label}
                                   </Link>
@@ -562,7 +556,10 @@ export default function Navbar() {
                   href="tel:+97142800334"
                   className="inline-flex items-center gap-2 text-xs font-medium text-black"
                 >
-                  <Phone className="w-3.5 h-3.5 text-[#8b2626]" />
+                  <Phone
+                    className={`w-3.5 h-3.5 ${isTransparentOverHero ? "text-white" : "text-[#8b2626]"
+                      }`}
+                  />
                   <span>+971 4 280 0334</span>
                 </a>
                 <Link

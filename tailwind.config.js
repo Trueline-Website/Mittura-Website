@@ -6,6 +6,11 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["Inter", "sans-serif"],
+        serif: ["Inter", "sans-serif"],
+        mono: ["Inter", "sans-serif"],
+      },
       colors: {
         brand: "#8b2626",      // Updated brighter Mittura maroon
         "brand-dark": "#5c1c1c", // Original dark maroon

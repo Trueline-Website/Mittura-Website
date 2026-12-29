@@ -187,7 +187,7 @@ const VisionMission = () => {
           {/* Main Image Container */}
           <div className="relative z-10 w-full aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl group">
             <img
-              src="/vision-img.png"
+              src="/vision-img.jpg"
               alt="Kattam Construction Excellence"
               className="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-110"
             />

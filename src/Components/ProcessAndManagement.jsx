@@ -98,7 +98,7 @@ const ProcessAndManagement = () => {
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{
-              backgroundImage: 'url("/process-management.png")',
+              backgroundImage: 'url("/process-management.jpg")',
               clipPath: "polygon(15% 0, 100% 0, 100% 100%, 0% 100%)",
             }}
           >
@@ -223,7 +223,7 @@ const ProcessAndManagement = () => {
           <div
             className="absolute inset-0 bg-cover bg-center"
             style={{
-              backgroundImage: 'url("/process-management.png")',
+              backgroundImage: 'url("/process-management.jpg")',
               clipPath: "polygon(0 0, 85% 0, 100% 100%, 0% 100%)",
             }}
           >

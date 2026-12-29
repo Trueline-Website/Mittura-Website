@@ -43,9 +43,9 @@ export default function PortfolioPage({ initialStatus = "all" }) {
   return (
     <div className="w-full bg-white text-black font-sans antialiased">
       {/* COMPACT ARCHITECTURAL BANNER */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
         <img
-          src="/hero-bg.png"
+          src="/hero-bg.jpg"
           alt={pageTitle}
           className="absolute inset-0 w-full h-full object-cover opacity-45"
         />
@@ -68,8 +68,8 @@ export default function PortfolioPage({ initialStatus = "all" }) {
 
       {/* FILTER BAR */}
       <div className="w-full bg-white border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-7 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-8 overflow-x-auto w-full md:w-auto">
+        <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-20 py-6 sm:py-7 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div className="w-full lg:w-auto flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-3 sm:gap-8">
             {statusTabs.map((tab) => {
               const isCurrent = activeStatus === tab.key;
               return (
@@ -98,13 +98,13 @@ export default function PortfolioPage({ initialStatus = "all" }) {
             })}
           </div>
 
-          <div className="flex flex-nowrap items-center gap-2 overflow-x-auto">
+          <div className="w-full lg:w-auto flex flex-wrap items-center justify-center lg:justify-end gap-2">
             {categories.map((cat) => (
               <button
                 key={cat}
                 type="button"
                 onClick={() => setActiveCategory(cat)}
-                className={`px-3 py-1.5 text-[11px] uppercase tracking-[0.12em] border transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                className={`px-3 py-1.5 text-[11px] uppercase tracking-[0.12em] border transition-colors cursor-pointer whitespace-nowrap ${
                   activeCategory === cat
                     ? "bg-[#8b2626] border-[#8b2626] text-white"
                     : "bg-white border-black/15 text-black hover:border-[#8b2626]"
@@ -118,8 +118,8 @@ export default function PortfolioPage({ initialStatus = "all" }) {
       </div>
 
       {/* CLEAN BORDERLESS 3-COLUMN GRID */}
-      <section className="py-24 lg:py-32 bg-white">
-        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
+      <section className="py-16 sm:py-24 lg:py-32 bg-white">
+        <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-20">
           {filteredProjects.length === 0 ? (
             <div className="py-16 text-center">
               <p className="font-editorial text-2xl text-black mb-3">

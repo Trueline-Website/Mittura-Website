@@ -12,11 +12,9 @@ export default function ConstructionLoader({ onComplete }) {
           clearInterval(interval);
           return 100;
         }
-        const remaining = 100 - prev;
-        const step = remaining > 20 ? (Math.random() > 0.35 ? 2 : 3) : 2;
-        return Math.min(100, prev + step);
+        return Math.min(100, prev + 8);
       });
-    }, 24);
+    }, 18);
 
     return () => clearInterval(interval);
   }, []);
@@ -25,19 +23,20 @@ export default function ConstructionLoader({ onComplete }) {
     if (progress === 100) {
       const exitTimer = setTimeout(() => {
         if (onComplete) onComplete();
-      }, 320);
+      }, 120);
       return () => clearTimeout(exitTimer);
     }
   }, [progress, onComplete]);
 
   return (
     <motion.div
+      onClick={() => onComplete && onComplete()}
       initial={{ y: 0 }}
       exit={{
         y: "-100%",
-        transition: { duration: 0.75, ease: [0.77, 0, 0.175, 1] },
+        transition: { duration: 0.5, ease: [0.77, 0, 0.175, 1] },
       }}
-      className="fixed inset-0 z-[9999] flex flex-col justify-between bg-mittura-gradient text-white p-6 sm:p-12 overflow-hidden select-none"
+      className="fixed inset-0 z-[9999] flex flex-col justify-between bg-mittura-gradient text-white p-6 sm:p-12 overflow-hidden select-none cursor-pointer"
     >
       {/* TOP BAR */}
       <div className="flex items-center justify-between border-b border-white/20 pb-5">
@@ -69,11 +68,11 @@ export default function ConstructionLoader({ onComplete }) {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="font-editorial text-4xl sm:text-6xl font-normal text-white leading-tight mb-3"
         >
-          Building Excellence.
+          Built With Care.
         </motion.h1>
 
         <p className="text-xs sm:text-sm uppercase tracking-[0.2em] text-white/55">
-          Turnkey Contracting &amp; Hospitality
+          Construction &amp; Hospitality Contracting
         </p>
       </div>
 

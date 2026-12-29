@@ -96,7 +96,7 @@ const ExecutionDirective = () => {
         <div
           className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 hover:scale-105"
           style={{
-            backgroundImage: 'url("/execution-directive.png")',
+            backgroundImage: 'url("/execution-directive.jpg")',
             clipPath:
               'polygon(15% 0, 100% 0, 100% 100%, 0% 100%)'
           }}

@@ -23,7 +23,7 @@ export default function CareersPage() {
   return (
     <div className="w-full bg-white text-black font-sans antialiased">
       {/* COMPACT HERO */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
         <img
           src="/generated/careers-team.jpg"
           alt="Careers at Mittura"
@@ -46,7 +46,7 @@ export default function CareersPage() {
       </section>
 
       {/* ROLES & APPLICATION */}
-      <section className="py-24 lg:py-36 bg-white">
+      <section className="py-16 sm:py-24 lg:py-36 bg-white">
         <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-start">
           <div className="lg:col-span-7">
             <Reveal>
@@ -94,7 +94,7 @@ export default function CareersPage() {
             </StaggerGrid>
           </div>
 
-          <Reveal delay={0.1} className="lg:col-span-5 bg-[#F7F7F7] p-10 sm:p-12 border border-black/10">
+          <Reveal delay={0.1} className="lg:col-span-5 bg-[#F7F7F7] p-6 sm:p-10 lg:p-12 border border-black/10">
             <h3 className="font-editorial text-3xl font-normal text-black mb-6">
               Apply Now
             </h3>

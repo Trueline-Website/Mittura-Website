@@ -20,8 +20,8 @@ const constructionCapabilities = [
 ];
 
 const hospitalityOfferings = [
-  { title: "Hospitality Spaces", image: "/hero-villa.png" },
-  { title: "Restaurants & Lounges", image: "/hero-fitout.png" },
+  { title: "Hospitality Spaces", image: "/hero-villa.jpg" },
+  { title: "Restaurants & Lounges", image: "/hero-fitout.jpg" },
   { title: "Furniture & Finishes", image: "/photo2.jpeg" },
   { title: "Bespoke Interiors", image: "/photo3.jpeg" },
 ];
@@ -52,7 +52,7 @@ export default function DivisionsSection() {
             className="relative h-72 sm:h-80 overflow-hidden group rounded-[4px]"
           >
             <img
-              src="/hero-highrise.png"
+              src="/hero-highrise.jpg"
               alt="Construction & Contracting"
               className="w-full h-full object-cover grayscale contrast-125 transition-transform duration-700 group-hover:scale-105"
             />
@@ -75,7 +75,7 @@ export default function DivisionsSection() {
             className="relative h-72 sm:h-80 overflow-hidden group rounded-[4px]"
           >
             <img
-              src="/hero-fitout.png"
+              src="/hero-fitout.jpg"
               alt="Hospitality & FF&E"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
@@ -127,7 +127,7 @@ export default function DivisionsSection() {
           </div>
           <div className="lg:col-span-7 min-h-[260px] lg:min-h-[360px] overflow-hidden">
             <img
-              src="/hero-bridge.png"
+              src="/hero-bridge.jpg"
               alt="Construction & Contracting"
               className="w-full h-full object-cover grayscale contrast-125"
             />
@@ -179,7 +179,7 @@ export default function DivisionsSection() {
           </div>
           <div className="lg:col-span-7 min-h-[260px] lg:min-h-[360px] overflow-hidden">
             <img
-              src="/hero-fitout.png"
+              src="/hero-fitout.jpg"
               alt="Hospitality & FF&E"
               className="w-full h-full object-cover"
             />

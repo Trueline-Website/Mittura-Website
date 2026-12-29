@@ -35,7 +35,7 @@ export default function AboutPage() {
   return (
     <div className="w-full bg-white text-black font-sans antialiased">
       {/* COMPACT HERO BANNER */}
-      <section className="relative w-full h-[42vh] min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
+      <section className="relative w-full h-[34vh] sm:h-[42vh] min-h-[260px] sm:min-h-[320px] bg-mittura-gradient text-white overflow-hidden select-none flex items-end pb-14 pt-28">
         <img
           src="/photo3.jpeg"
           alt="About Mittura"
@@ -59,7 +59,7 @@ export default function AboutPage() {
 
       {/* SUB-NAV */}
       <div className="w-full bg-white border-b border-black/10">
-        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 py-5 flex items-center gap-8 sm:gap-10 overflow-x-auto no-scrollbar">
           <Link
             to="/about"
             aria-current="page"
@@ -80,18 +80,18 @@ export default function AboutPage() {
       </div>
 
       {/* MINIMAL OVERVIEW CONTENT */}
-      <section className="py-24 lg:py-36 bg-white">
+      <section className="py-16 sm:py-24 lg:py-36 bg-white">
         <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-center mb-24 lg:mb-28">
             <Reveal x={-20} y={0} className="lg:col-span-6">
               <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8b2626] block mb-3">
-                Established 2018 • Dubai, UAE
+                Founded 2018 • Dubai, UAE
               </span>
               <h2 className="font-editorial text-3xl sm:text-5xl font-normal text-black leading-[1.15] mb-6">
-                Built on discipline. Proven across Dubai&apos;s landmarks.
+                Straightforward building, backed by our own team.
               </h2>
               <p className="text-sm sm:text-base text-black/70 leading-relaxed mb-8 max-w-lg">
-                Mittura Building Contracting L.L.C. unifies civil execution, MEP engineering, and bespoke hospitality interiors under direct in-house governance and our 24-Month Platinum Guarantee.
+                Mittura Building Contracting L.L.C. brings civil construction, MEP engineering, and interior fit-outs together under one roof, with direct supervision and our 24-month workmanship guarantee.
               </p>
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-black/10">
@@ -114,9 +114,9 @@ export default function AboutPage() {
             <Reveal x={20} y={0} delay={0.1} className="lg:col-span-6">
               <div className="aspect-[4/3] overflow-hidden bg-[#F7F7F7] group">
                 <img
-                  src="/why-img.png"
+                  src="/why-img.jpg"
                   alt="Mittura Engineering"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  decoding="async" loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </Reveal>

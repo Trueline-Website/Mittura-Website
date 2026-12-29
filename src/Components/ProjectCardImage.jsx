@@ -50,6 +50,8 @@ export default function ProjectCardImage({ project, logoWhite }) {
         key={currentIndex}
         src={currentImage}
         alt={`${project.name} - ${currentIndex + 1}`}
+        loading="lazy"
+        decoding="async"
         className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         onError={(e) => {
           e.target.src = "/photo2.jpeg";
@@ -64,7 +66,7 @@ export default function ProjectCardImage({ project, logoWhite }) {
             type="button"
             onClick={handlePrev}
             aria-label="Previous image"
-            className="absolute left-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-[#8b2626]/80 hover:bg-[#5c1c1c] text-white flex items-center justify-center backdrop-blur-xs transition-all duration-200 opacity-90 hover:opacity-100 hover:scale-110 shadow-md focus:outline-none"
+            className="absolute left-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-none bg-[#8b2626]/80 hover:bg-[#5c1c1c] text-white flex items-center justify-center backdrop-blur-xs transition-all duration-200 opacity-90 hover:opacity-100 hover:scale-110 shadow-md focus:outline-none"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
@@ -73,13 +75,13 @@ export default function ProjectCardImage({ project, logoWhite }) {
             type="button"
             onClick={handleNext}
             aria-label="Next image"
-            className="absolute right-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-[#8b2626]/80 hover:bg-[#5c1c1c] text-white flex items-center justify-center backdrop-blur-xs transition-all duration-200 opacity-90 hover:opacity-100 hover:scale-110 shadow-md focus:outline-none"
+            className="absolute right-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-none bg-[#8b2626]/80 hover:bg-[#5c1c1c] text-white flex items-center justify-center backdrop-blur-xs transition-all duration-200 opacity-90 hover:opacity-100 hover:scale-110 shadow-md focus:outline-none"
           >
             <ChevronRight className="w-4 h-4" />
           </button>
 
           {/* Slider Dots */}
-          <div className="absolute top-4 right-4 z-20 flex items-center gap-1.5 bg-[#5c1c1c]/80 px-2 py-1 rounded-full backdrop-blur-xs">
+          <div className="absolute top-4 right-4 z-20 flex items-center gap-1.5 bg-[#5c1c1c]/80 px-2 py-1 rounded-none backdrop-blur-xs">
             {images.map((_, i) => (
               <button
                 key={i}
@@ -90,7 +92,7 @@ export default function ProjectCardImage({ project, logoWhite }) {
                   setCurrentIndex(i);
                 }}
                 aria-label={`Go to image ${i + 1}`}
-                className={`transition-all rounded-full ${
+                className={`transition-all rounded-none ${
                   i === currentIndex
                     ? "w-4 h-1.5 bg-white"
                     : "w-1.5 h-1.5 bg-white/55 hover:bg-white"

@@ -1,8 +1,8 @@
 /* Minimal full-width animated navbar utilities */
 .navbar-focus-ring:focus-visible {
-  outline: 2px solid #C43030;
+  outline: 2px solid #8b2626;
   outline-offset: 4px;
-  border-radius: 2px;
+  border-radius: 0px;
 }
 
 @media (forced-colors: active) {

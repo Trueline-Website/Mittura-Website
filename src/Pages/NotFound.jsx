@@ -13,7 +13,7 @@ export default function NotFound() {
           Page Not Found
         </h1>
         <p className="text-sm text-black/65 mb-8 leading-relaxed">
-          The page you are looking for has been moved or is unavailable.
+          Sorry, we couldn&apos;t find that page. It may have been moved or removed.
         </p>
         <div className="flex items-center justify-center gap-4">
           <Link

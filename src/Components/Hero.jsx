@@ -6,34 +6,35 @@ import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 const SLIDES = [
   {
     id: "legacy",
-    line1: "A Legacy",
-    line2: "Built on Quality.",
+    line1: "Built Properly.",
+    line2: "Handed Over on Time.",
     to: "/about/legacy",
-    linkLabel: "Discover Our Story",
-    image: "/mittura-projects/the118-2.png",
+    linkLabel: "Read Our Story",
+    image: "/mittura-projects/the118-2.jpg",
   },
   {
     id: "construction",
-    line1: "Precision Civil",
-    line2: "& MEP Delivery.",
+    line1: "Solid Structure.",
+    line2: "Reliable MEP.",
     to: "/construction",
     linkLabel: "Construction & Contracting",
-    image: "/hero-highrise.png",
+    image: "/hero-highrise.jpg",
   },
   {
     id: "hospitality",
-    line1: "Bespoke Spaces.",
-    line2: "Turnkey Craft.",
+    line1: "Tailored Interiors",
+    line2: "for Hospitality.",
     to: "/hospitality",
     linkLabel: "Hospitality & FF&E",
-    image: "/mittura-projects/casa-lusso-1.png",
+    image: "/mittura-projects/casa-lusso-1.jpg",
   },
   {
     id: "infrastructure",
-    line1: "Engineering Dubai’s",
-    line2: "Next Landmarks.",
+    line1: "Building Spaces",
+    line2: "Across Dubai",
+    line3: "Since 2018.",
     to: "/projects",
-    linkLabel: "Explore Projects",
+    linkLabel: "See Our Projects",
     image: "/generated/about-legacy.jpg",
   },
 ];
@@ -43,14 +44,13 @@ const SLIDE_DURATION_MS = 5500;
 export default function Hero({ isLoaded = true }) {
   const shouldReduceMotion = useReducedMotion();
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
   const [controlsHovered, setControlsHovered] = useState(false);
   const [announcement, setAnnouncement] = useState("");
   const touchStartX = useRef(null);
 
   const totalSlides = SLIDES.length;
   const activeSlide = SLIDES[currentIndex];
-  const effectivelyPaused = isPaused || controlsHovered;
+  const effectivelyPaused = controlsHovered;
 
   const goToSlide = useCallback(
     (nextIndex, announce = true) => {
@@ -93,7 +93,7 @@ export default function Hero({ isLoaded = true }) {
       aria-label="Mittura Featured Showcase"
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
-      className="relative w-full h-screen min-h-[640px] bg-mittura-gradient text-white overflow-hidden select-none"
+      className="relative w-full h-[100svh] min-h-[540px] sm:min-h-[640px] bg-mittura-gradient text-white overflow-hidden select-none"
     >
       {/* FULL-SCREEN ANIMATED IMAGE WITH KEN BURNS ZOOM STARTING ON REVEAL */}
       <AnimatePresence mode="sync">
@@ -111,6 +111,8 @@ export default function Hero({ isLoaded = true }) {
           <motion.img
             src={activeSlide.image}
             alt={`${activeSlide.line1} ${activeSlide.line2}`}
+            fetchPriority={currentIndex === 0 ? "high" : "auto"}
+            decoding="async"
             initial={
               shouldReduceMotion ? { scale: 1 } : { scale: 1.12 }
             }
@@ -133,7 +135,7 @@ export default function Hero({ isLoaded = true }) {
       </AnimatePresence>
 
       {/* MINIMAL LEFT EDITORIAL HEADLINE */}
-      <div className="relative z-10 w-full h-full px-6 sm:px-10 lg:px-16 xl:px-24 flex flex-col justify-center">
+      <div className="relative z-10 w-full h-full px-5 sm:px-10 lg:px-16 xl:px-24 flex flex-col justify-center">
         <div className="max-w-2xl pt-12">
           <AnimatePresence mode="wait">
             <motion.div
@@ -153,10 +155,16 @@ export default function Hero({ isLoaded = true }) {
                 ease: [0.16, 1, 0.3, 1],
               }}
             >
-              <h1 className="font-editorial text-4xl sm:text-6xl lg:text-[68px] font-normal leading-[1.05] tracking-[-0.01em] text-white mb-6">
+              <h1 className="font-editorial text-3xl sm:text-5xl lg:text-[68px] font-normal leading-[1.08] sm:leading-[1.05] tracking-[-0.01em] text-white mb-6">
                 {activeSlide.line1}
                 <br />
                 {activeSlide.line2}
+                {activeSlide.line3 && (
+                  <>
+                    <br />
+                    {activeSlide.line3}
+                  </>
+                )}
               </h1>
 
               <Link
@@ -214,7 +222,7 @@ export default function Hero({ isLoaded = true }) {
               <span className="max-w-0 overflow-hidden whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.16em] text-white opacity-0 group-hover:max-w-[160px] group-hover:opacity-100 group-hover:pl-3.5 group-hover:pr-2 transition-all duration-300">
                 {item.label}
               </span>
-              <span className="w-9 h-9 rounded-full flex items-center justify-center text-white group-hover:bg-white group-hover:text-[#8b2626] transition-colors shrink-0">
+              <span className="w-9 h-9 rounded-none flex items-center justify-center text-white group-hover:bg-white group-hover:text-[#8b2626] transition-colors shrink-0">
                 <IconComp className="w-3.5 h-3.5" />
               </span>
             </>
@@ -225,7 +233,7 @@ export default function Hero({ isLoaded = true }) {
               key={item.label}
               href={item.href}
               aria-label={item.label}
-              className="group flex items-center rounded-full bg-[#5c1c1c]/80 hover:bg-[#8b2626] backdrop-blur-md border border-white/25 p-0.5 shadow-lg transition-all duration-300"
+              className="group flex items-center rounded-none bg-[#5c1c1c]/80 hover:bg-[#8b2626] backdrop-blur-md border border-white/25 p-0.5 shadow-lg transition-all duration-300"
             >
               {inner}
             </a>
@@ -234,7 +242,7 @@ export default function Hero({ isLoaded = true }) {
               key={item.label}
               to={item.to}
               aria-label={item.label}
-              className="group flex items-center rounded-full bg-[#5c1c1c]/80 hover:bg-[#8b2626] backdrop-blur-md border border-white/25 p-0.5 shadow-lg transition-all duration-300"
+              className="group flex items-center rounded-none bg-[#5c1c1c]/80 hover:bg-[#8b2626] backdrop-blur-md border border-white/25 p-0.5 shadow-lg transition-all duration-300"
             >
               {inner}
             </Link>

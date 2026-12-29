@@ -78,7 +78,7 @@ export default function QHSEPolicy() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[4/5] bg-[#F5F5F5] overflow-hidden border border-slate-200 shadow-md">
               <img
-                src="/hero-engineer.png"
+                src="/hero-engineer.jpg"
                 alt="QHSE Safety Officer on Dubai Construction Site"
                 className="w-full h-full object-cover"
               />

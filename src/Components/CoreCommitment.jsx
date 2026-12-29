@@ -26,7 +26,7 @@ const CoreCommitment = () => {
       <div
         className="relative md:absolute md:inset-0 w-full h-[40vh] md:h-full bg-cover bg-center z-0"
         style={{
-          backgroundImage: 'url("/commitment-bg-exact.png")',
+          backgroundImage: 'url("/commitment-bg-exact.jpg")',
         }}
       >
         <div className="absolute inset-0 bg-black/10" />
