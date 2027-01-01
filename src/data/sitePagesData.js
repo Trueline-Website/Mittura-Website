@@ -21,7 +21,7 @@ export const ABOUT_PAGES = {
     cards: [
       {
         title: "Dubai & Abu Dhabi Offices",
-        desc: "Dubai: 3504, Aspin Tower, Sheikh Zayed Road, P.O. Box 237763 | Abu Dhabi: ADCP Tower C, Office No. 2103, Al Zahiyah, PO Box. 54471 (Tel: 026444867).",
+        desc: "3504, Aspin Commercial Tower, Sheikh Zayed Road, P.O Box 237763, Dubai, UAE (+971 4 280 0334) | 2103, ADCP Tower C, Al Zahiya, P.O 54471, Abu Dhabi, UAE (+971 2 644 4867).",
       },
       {
         title: "Sectors We Build",

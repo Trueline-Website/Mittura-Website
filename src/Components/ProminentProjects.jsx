@@ -86,7 +86,13 @@ export default function ProminentProjects() {
           No upcoming projects are open to share yet. You can browse our current and completed work below.
         </div>
       ) : isCompact ? (
-        <div className="max-w-5xl mx-auto px-6 sm:px-10 grid grid-cols-1 sm:grid-cols-2 gap-8">
+        <div
+          className={`mx-auto px-6 sm:px-10 grid gap-8 ${
+            total === 1
+              ? "max-w-md grid-cols-1"
+              : "max-w-5xl grid-cols-1 sm:grid-cols-2"
+          }`}
+        >
           {visibleProjects.map((project) => (
             <Link
               key={project.id}
@@ -107,7 +113,7 @@ export default function ProminentProjects() {
               </span>
 
               <div className="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-4">
-                <h3 className="font-editorial text-2xl sm:text-3xl font-normal text-white leading-tight">
+                <h3 className="font-editorial text-xl sm:text-2xl font-normal text-white leading-tight">
                   {project.name}
                 </h3>
                 <span className="text-[11px] uppercase tracking-[0.14em] text-white/90 font-semibold shrink-0">

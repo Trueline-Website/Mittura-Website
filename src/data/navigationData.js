@@ -8,7 +8,7 @@ export const NAVIGATION_ITEMS = [
     description:
       "One direct team handling civil construction, MEP services, and custom interior fit-outs.",
     featuredImage: "/generated/about-company-profile.jpg",
-    featuredCaption: "3504 Aspin Tower • Sheikh Zayed Road, Dubai",
+    featuredCaption: "3504, Aspin Commercial Tower • Sheikh Zayed Road, Dubai",
     layout: "list",
     links: [
       {
@@ -211,7 +211,7 @@ export const NAVIGATION_ITEMS = [
     description:
       "Reach our tenders and projects desk on Sheikh Zayed Road, or look at open roles on our team.",
     featuredImage: "/generated/careers-team.jpg",
-    featuredCaption: "Dubai HQ & Abu Dhabi Office • +971 4 280 0334 • 026444867",
+    featuredCaption: "+971 4 280 0334 (Dubai) • +971 2 644 4867 (Abu Dhabi)",
     layout: "list",
     links: [
       {

@@ -196,5 +196,33 @@
       "/projects/saj-villa-3.jpg"
     ],
     "isPlaceholder": false
+  },
+  {
+    "id": 11,
+    "index": "11",
+    "name": "RESIDENTIAL VILLA - ADEL JUMA HUMAID KHUMAISAN ALDHAHERI",
+    "category": "Residential",
+    "status": "upcoming",
+    "location": "UAE",
+    "type": "Private Contemporary Villa",
+    "timeline": "Upcoming",
+    "scope": "Full Civil Construction, MEP, Facade & Turnkey Finishes",
+    "description": "An upcoming private villa for Adel Juma Humaid Khumaisan Aldhaheri featuring stepped modern elevations, tall glazing, boundary gate works, and full MEP and interior finishes.",
+    "mainImage": "/mittura-projects/adel-villa-3.jpg",
+    "images": [
+      "/mittura-projects/adel-villa-3.jpg",
+      "/mittura-projects/adel-villa-1.jpg",
+      "/mittura-projects/adel-villa-2.jpg",
+      "/mittura-projects/adel-villa-4.jpg",
+      "/mittura-projects/adel-villa-5.jpg"
+    ],
+    "gallery": [
+      "/mittura-projects/adel-villa-3.jpg",
+      "/mittura-projects/adel-villa-1.jpg",
+      "/mittura-projects/adel-villa-2.jpg",
+      "/mittura-projects/adel-villa-4.jpg",
+      "/mittura-projects/adel-villa-5.jpg"
+    ],
+    "isPlaceholder": false
   }
 ]

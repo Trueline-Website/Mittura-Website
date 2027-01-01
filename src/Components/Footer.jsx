@@ -118,13 +118,13 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-white/85 shrink-0 mt-0.5" />
                 <span>
-                  3504, Aspin Tower, P.O.Box 237763, Sheikh Zayed Road, Dubai, UAE
+                  3504, Aspin Commercial Tower, Sheikh Zayed Road, P.O Box 237763, Dubai, UAE
                 </span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-white/85 shrink-0" />
                 <a href="tel:+97142800334" className="hover:underline transition-colors">
-                  +971 4 280 0334
+                  +971 4 280 0334 (Dubai)
                 </a>
               </div>
             </div>
@@ -139,13 +139,13 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-white/85 shrink-0 mt-0.5" />
                 <span>
-                  ADCP Tower C, Office No. 2103, Al Zahiyah, Abu Dhabi, PO Box. 54471
+                  2103, ADCP Tower C, Al Zahiya, P.O 54471, Abu Dhabi, UAE
                 </span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-white/85 shrink-0" />
-                <a href="tel:026444867" className="hover:underline transition-colors">
-                  Tel: 026444867
+                <a href="tel:+97126444867" className="hover:underline transition-colors">
+                  +971 2 644 4867 (Abu Dhabi)
                 </a>
               </div>
             </div>

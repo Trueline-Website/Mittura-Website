@@ -83,12 +83,20 @@ export default function ContactPage() {
                 <span className="font-editorial text-xl text-black/55 block mb-0.5">
                   Call us on
                 </span>
-                <a
-                  href="tel:+97142800334"
-                  className="text-sm font-medium text-black hover:text-[#8b2626] transition-colors"
-                >
-                  +971 4 280 0334
-                </a>
+                <div className="space-y-1.5">
+                  <a
+                    href="tel:+97142800334"
+                    className="block text-sm font-medium text-black hover:text-[#8b2626] transition-colors"
+                  >
+                    +971 4 280 0334 (Dubai)
+                  </a>
+                  <a
+                    href="tel:+97126444867"
+                    className="block text-sm font-medium text-black hover:text-[#8b2626] transition-colors"
+                  >
+                    +971 2 644 4867 (Abu Dhabi)
+                  </a>
+                </div>
               </div>
             </StaggerItem>
 
@@ -99,7 +107,7 @@ export default function ContactPage() {
                   Dubai Headquarters
                 </span>
                 <p className="text-sm text-black">
-                  3504, Aspin Tower, P.O.Box 237763, Sheikh Zayed Road, Dubai, UAE
+                  3504, Aspin Commercial Tower, Sheikh Zayed Road, P.O Box 237763, Dubai, UAE
                 </p>
               </div>
             </StaggerItem>
@@ -111,13 +119,13 @@ export default function ContactPage() {
                   Abu Dhabi Office
                 </span>
                 <p className="text-sm text-black leading-relaxed">
-                  ADCP Tower C, Office No. 2103, Al Zahiyah, Abu Dhabi, PO Box. 54471
+                  2103, ADCP Tower C, Al Zahiya, P.O 54471, Abu Dhabi, UAE
                 </p>
                 <a
-                  href="tel:026444867"
+                  href="tel:+97126444867"
                   className="inline-block text-sm font-medium text-black hover:text-[#8b2626] transition-colors mt-1"
                 >
-                  Tel: 026444867
+                  +971 2 644 4867 (Abu Dhabi)
                 </a>
               </div>
             </StaggerItem>
